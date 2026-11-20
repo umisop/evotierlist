@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-11-18T07:54:01.585Z",
+  "source": "GameTora public static JSON",
+  "mappingMethod": "skills.rarity=6 + skills.char[] → character-cards.card_id",
+  "jpReleaseStart": "2021-02-24",
+  "jpReleaseCutoff": "2023-07-31",
+  "totalCharacterCards": 274,
+  "evolutionSkillRecords": 694,
+  "evolutionSkillsWithoutOwners": 53,
+  "ownerCardIdsNotFound": [],
+  "cardsWithEvolutionSkills": 274,
+  "inScopeCharacterOutfitsWithEvolutionSkills": 137,
+  "evolutionSkillCount": 341,
+  "missingSkillIds": [],
+  "ownersSkippedForMissingSkillNames": [],
+  "endpoints": [
+    {
+      "cardId": 103202,
+      "character": "Agnes Tachyon",
+      "outfit": "Summer",
+      "skills": [
+        "Devil's Laplace",
+        "Blinding Luxon"
+      ]
+    },
+    {
+      "cardId": 100202,
+      "character": "Silence Suzuka",
+      "outfit": "Summer",
+      "skills": [
+        "Ultramarine Getaway",
+        "Ráfaga Azul",
+        "Crossing the Ocean"
+      ]
+    }
+  ]
+}

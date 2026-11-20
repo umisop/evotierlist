@@ -1,0 +1,25 @@
+{
+  "source": "GameTora",
+  "server": "Japan",
+  "start": "2021-02-24",
+  "cutoff": "2023-07-31",
+  "inclusiveEndpoints": [
+    {
+      "cardId": 103202,
+      "character": "Agnes Tachyon",
+      "outfit": "Summer",
+      "jpReleaseDate": "2023-07-31",
+      "gameToraUrl": "https://gametora.com/ja/umamusume/characters/103202-agnes-tachyon"
+    },
+    {
+      "cardId": 100202,
+      "character": "Silence Suzuka",
+      "outfit": "Summer",
+      "jpReleaseDate": "2023-07-31",
+      "gameToraUrl": "https://gametora.com/ja/umamusume/characters/100202-silence-suzuka"
+    }
+  ],
+  "filter": "Include every playable Japanese character/outfit card released between 2021-02-24 and 2023-07-31 inclusive. Use each GameTora Japanese character profile implementation date, never release_en (Global schedule).",
+  "evolutionSkillJoin": "Filter GameTora skills where rarity === 6 (Evolution Skill), read the owner character-card IDs from skills[].char (with localized owner-list fallbacks), then match those IDs to character-cards[].card_id.",
+  "includedData": "Evolution Skill name + owning character/outfit + corresponding character portrait + Japanese release date + GameTora source link only. No character biography/profile stats, ordinary skills, unique skills, support cards, or event data."
+}
