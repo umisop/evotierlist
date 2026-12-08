@@ -22,8 +22,8 @@ const ORIGIN = 'https://gametora.com';
 const MANIFEST_URL = `${ORIGIN}/data/manifests/umamusume.json`;
 const START_DATE = '2021-02-24';
 const CUTOFF_DATE = '2023-07-31';
+const IMPORT_SCHEMA_VERSION = 6;
 const GRANDMASTER_CARD_IDS = new Set([105701,106601,108501,108301,106902,107102,107601,110501,104102,106202,110601,108401,101202,105102,105501,104802,105302,110401,107001,100202,103202]);
-const GRANDMASTER_SKILL_IDS = new Set([100202111,100202211,101202111,101202211,103202111,103202211,104102111,104102211,104802111,104802211,105102111,105102211,105302111,105302211,105501111,105501211,105701111,105701211,106202111,106202211,106601111,106601211,106902111,106902211,107001111,107001211,107102111,107102211,107601111,107601211,108301111,108301211,108401111,108401211,108501111,108501211,110401111,110401211,110501111,110501211,110601111,110601211]);
 const ENDPOINTS = [
   {
     cardId: 103202,
@@ -36,7 +36,6 @@ const ENDPOINTS = [
     outfit: 'Summer',
   },
 ];
-const EVOLUTION_RELEASE_OVERRIDES = new Map([[100101111, '2026-11-01'], [100101211, '2026-11-01'], [100102111, '2026-11-01'], [100102211, '2026-11-01'], [100201111, '2026-11-01'], [100201211, '2026-11-01'], [101001111, '2026-11-01'], [101001211, '2026-11-01'], [101302111, '2026-11-01'], [101302211, '2026-11-01'], [101602111, '2026-11-01'], [101602211, '2026-11-01'], [101902111, '2026-11-01'], [101902211, '2026-11-01'], [102102111, '2026-11-01'], [102102211, '2026-11-01'], [102201111, '2026-11-01'], [102201211, '2026-11-01'], [102202111, '2026-11-01'], [102202211, '2026-11-01'], [102801111, '2026-11-01'], [102801211, '2026-11-01'], [103502111, '2026-11-01'], [103502211, '2026-11-01'], [104301111, '2026-11-01'], [104301211, '2026-11-01'], [104701111, '2026-11-01'], [104701211, '2026-11-01'], [105301111, '2026-11-01'], [105301211, '2026-11-01'], [105901111, '2026-11-01'], [105901211, '2026-11-01'], [106401111, '2026-11-01'], [106401211, '2026-11-01'], [107201111, '2026-11-01'], [107201211, '2026-11-01'], [100401111, '2026-11-01'], [100401211, '2026-11-01'], [100402111, '2026-11-01'], [100402211, '2026-11-01'], [104901111, '2026-11-01'], [104901211, '2026-11-01'], [106702111, '2026-11-01'], [106702211, '2026-11-01'], [100602111, '2026-11-01'], [100602211, '2026-11-01'], [101502111, '2026-11-01'], [101502211, '2026-11-01'], [103402111, '2026-11-01'], [103402211, '2026-11-01'], [100902111, '2026-11-01'], [100902211, '2026-11-01'], [102301111, '2026-11-01'], [102301211, '2026-11-01'], [104502111, '2026-11-01'], [104502211, '2026-11-01'], [109801111, '2026-11-01'], [109801211, '2026-11-01'], [101002111, '2026-11-01'], [101002211, '2026-11-01'], [102901111, '2026-11-01'], [102901211, '2026-11-01'], [103801111, '2026-11-01'], [103801211, '2026-11-01'], [100702111, '2026-11-01'], [100702211, '2026-11-01'], [108701111, '2026-11-01'], [108701211, '2026-11-01'], [106101111, '2026-11-01'], [106101211, '2026-11-01'], [101303111, '2026-11-01'], [101303211, '2026-11-01'], [101701111, '2026-11-01'], [101701211, '2026-11-01'], [106001111, '2026-11-01'], [106001211, '2026-11-01'], [106002111, '2026-11-01'], [106002211, '2026-11-01'], [100103111, '2026-11-01'], [100103211, '2026-11-01'], [100301111, '2026-11-01'], [100301211, '2026-11-01'], [100302111, '2026-11-01'], [100302211, '2026-11-01'], [100501111, '2026-11-01'], [100501211, '2026-11-01'], [100502111, '2026-11-01'], [100502211, '2026-11-01'], [100601111, '2026-11-01'], [100601211, '2026-11-01'], [100701111, '2026-11-01'], [100701211, '2026-11-01'], [100801111, '2026-11-01'], [100801211, '2026-11-01'], [100802111, '2026-11-01'], [100802211, '2026-11-01'], [100901111, '2026-11-01'], [100901211, '2026-11-01'], [101101111, '2026-11-01'], [101101211, '2026-11-01'], [101102111, '2026-11-01'], [101102211, '2026-11-01'], [101201111, '2026-11-01'], [101201211, '2026-11-01'], [101301111, '2026-11-01'], [101301211, '2026-11-01'], [101401111, '2026-11-01'], [101401211, '2026-11-01'], [101402111, '2026-11-01'], [101402211, '2026-11-01'], [101501111, '2026-11-01'], [101501211, '2026-11-01'], [101601111, '2026-11-01'], [101601211, '2026-11-01'], [101702111, '2026-11-01'], [101702211, '2026-11-01'], [101801111, '2026-11-01'], [101801211, '2026-11-01'], [101802111, '2026-11-01'], [101802211, '2026-11-01'], [101901111, '2026-11-01'], [101901211, '2026-11-01'], [102001111, '2026-11-01'], [102001211, '2026-11-01'], [102002111, '2026-11-01'], [102002211, '2026-11-01'], [102101111, '2026-11-01'], [102101211, '2026-11-01'], [102302111, '2026-11-01'], [102302211, '2026-11-01'], [102401111, '2026-11-01'], [102401211, '2026-11-01'], [102402111, '2026-11-01'], [102402211, '2026-11-01'], [102501111, '2026-11-01'], [102501211, '2026-11-01'], [102601111, '2026-11-01'], [102601211, '2026-11-01'], [102602111, '2026-11-01'], [102602211, '2026-11-01'], [102701111, '2026-11-01'], [102701211, '2026-11-01'], [102702111, '2026-11-01'], [102702211, '2026-11-01'], [103001111, '2026-11-01'], [103001211, '2026-11-01'], [103002111, '2026-11-01'], [103002211, '2026-11-01'], [103101111, '2026-11-01'], [103101211, '2026-11-01'], [103102111, '2026-11-01'], [103102211, '2026-11-01'], [103201111, '2026-11-01'], [103201211, '2026-11-01'], [103301111, '2026-11-01'], [103301211, '2026-11-01'], [103401111, '2026-11-01'], [103401211, '2026-11-01'], [103501111, '2026-11-01'], [103501211, '2026-11-01'], [103601111, '2026-11-01'], [103601211, '2026-11-01'], [103701111, '2026-11-01'], [103701211, '2026-11-01'], [103702111, '2026-11-01'], [103702211, '2026-11-01'], [103802111, '2026-11-01'], [103802211, '2026-11-01'], [103901111, '2026-11-01'], [103901211, '2026-11-01'], [104001111, '2026-11-01'], [104001211, '2026-11-01'], [104002111, '2026-11-01'], [104002211, '2026-11-01'], [104101111, '2026-11-01'], [104101211, '2026-11-01'], [104201111, '2026-11-01'], [104201211, '2026-11-01'], [104401111, '2026-11-01'], [104401211, '2026-11-01'], [104501111, '2026-11-01'], [104501211, '2026-11-01'], [104601111, '2026-11-01'], [104601211, '2026-11-01'], [104602111, '2026-11-01'], [104602211, '2026-11-01'], [104801111, '2026-11-01'], [104801211, '2026-11-01'], [105001111, '2026-11-01'], [105001211, '2026-11-01'], [105002111, '2026-11-01'], [105002211, '2026-11-01'], [105101111, '2026-11-01'], [105101211, '2026-11-01'], [105201111, '2026-11-01'], [105201211, '2026-11-01'], [105202111, '2026-11-01'], [105202211, '2026-11-01'], [105601111, '2026-11-01'], [105601211, '2026-11-01'], [105602111, '2026-11-01'], [105602211, '2026-11-01'], [105801111, '2026-11-01'], [105801211, '2026-11-01'], [105802111, '2026-11-01'], [105802211, '2026-11-01'], [105902111, '2026-11-01'], [105902211, '2026-11-01'], [106102111, '2026-11-01'], [106102211, '2026-11-01'], [106201111, '2026-11-01'], [106201211, '2026-11-01'], [106501111, '2026-11-01'], [106501211, '2026-11-01'], [106701111, '2026-11-01'], [106701211, '2026-11-01'], [106801111, '2026-11-01'], [106801211, '2026-11-01'], [106802111, '2026-11-01'], [106802211, '2026-11-01'], [106901111, '2026-11-01'], [106901211, '2026-11-01'], [107101111, '2026-11-01'], [107101211, '2026-11-01'], [107401111, '2026-11-01'], [107401211, '2026-11-01'], [107801111, '2026-11-01'], [107801211, '2026-11-01'], [109901111, '2026-11-01'], [109901211, '2026-11-01'], [110001111, '2026-11-01'], [110001211, '2026-11-01']]);
 const DOCUMENTS = [
   ['skills', 'skills'],
   ['characters', 'characters'],
@@ -126,19 +125,41 @@ function parseJapaneseReleaseDate(html) {
 }
 
 
-function upcomingEvolutionReleaseDate(html, name) {
-  const text = visiblePageText(html);
-  const start = text.indexOf('Evolved skills');
-  if (start < 0) return null;
-  const end = text.indexOf('Skills from events', start);
-  const section = text.slice(start, end < 0 ? undefined : end);
+function parseEvolutionPageDetails(html, name) {
+  const text = visiblePageText(html).replace(/\s+/g, ' ').trim();
+  const lower = text.toLowerCase();
+  const heading = lower.lastIndexOf('evolved skills');
+  let section = heading >= 0 ? text.slice(heading) : text;
+  const eventIndex = section.toLowerCase().indexOf('skills from events');
+  if (eventIndex >= 0) section = section.slice(0, eventIndex);
+  const lowerSection = section.toLowerCase();
+  const lowerName = String(name).toLowerCase();
+  const positions = [];
+  let cursor = 0;
+  while ((cursor = lowerSection.indexOf(lowerName, cursor)) >= 0) { positions.push(cursor); cursor += lowerName.length; }
+  if (!positions.length) return { releaseDate: null, description: null };
   const monthPattern = /Upcoming\s*~?\s*(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+(20\d{2})/gi;
   const monthNumbers = { jan: '01', feb: '02', mar: '03', apr: '04', may: '05', jun: '06', jul: '07', aug: '08', sep: '09', oct: '10', nov: '11', dec: '12' };
-  const position = section.indexOf(name);
-  if (position < 0) return null;
-  const matches = [...section.slice(0, position).matchAll(monthPattern)];
-  const latest = matches.at(-1);
-  return latest ? latest[2] + '-' + monthNumbers[latest[1].slice(0, 3).toLowerCase()] + '-01' : null;
+  let releaseDate = null;
+  let description = null;
+  for (const position of positions) {
+    // GameTora places an upcoming label in the Conditions header for each
+    // individual evolved-skill card. Limit the lookup to that card so a date
+    // from a previous EVO can never leak into the next skill.
+    const before = section.slice(0, position);
+    const conditionStart = before.toLowerCase().lastIndexOf('conditions:');
+    const cardHeader = before.slice(conditionStart >= 0 ? conditionStart : Math.max(0, position - 500));
+    const latest = [...cardHeader.matchAll(monthPattern)].at(-1);
+    releaseDate = latest
+      ? latest[2] + '-' + monthNumbers[latest[1].slice(0, 3).toLowerCase()] + '-01'
+      : null;
+    const after = section.slice(position + lowerName.length);
+    const boundaries = ['Conditions:', 'Skills from events', 'Career Timeline'].map(label => after.toLowerCase().indexOf(label.toLowerCase())).filter(index => index >= 0);
+    const finish = boundaries.length ? Math.min(...boundaries) : Math.min(after.length, 500);
+    const candidate = after.slice(0, finish).replace(/^\s*(?:Image)?Details\s*/i, '').trim();
+    if (candidate && !candidate.startsWith('Image')) description = candidate;
+  }
+  return { releaseDate, description };
 }
 
 function cardSlug(card, characterName) {
@@ -206,30 +227,58 @@ function getEvolutionOwnerCardIds(skill) {
 const EFFECT_TYPE_NAMES = {
   1: 'Speed stat', 2: 'Stamina stat', 3: 'Power stat', 4: 'Guts stat', 5: 'Wisdom stat',
   6: 'Strategy change', 7: 'Stamina drain rate', 8: 'Field of vision', 9: 'Stamina recovery',
-  10: 'Start reaction time', 11: 'Force overtake inside', 12: 'Force overtake outside',
+  10: 'Start delay reduction', 11: 'Force overtake inside', 12: 'Force overtake outside',
   13: 'Panic duration', 14: 'Start delay', 21: 'Current speed', 22: 'Current speed',
   27: 'Target speed', 28: 'Lane movement speed', 29: 'Panic chance', 30: 'Push chance',
   31: 'Acceleration', 32: 'All stats', 35: 'Lane target', 36: 'Random skill activation',
   37: 'Random rare skill activation', 38: 'Debuff immunity', 39: 'Debuff strength',
-  40: 'Debuff strength when another skill activates', 50: 'Popularity requirement override',
+  40: 'Debuff strength when another skill activates', 41: 'Unique skill activation',
+  48: 'Zenkai Spurt effect', 49: 'Unique skill reactivation',
+  50: 'Popularity requirement override',
   501: 'Challenge Match bonus', 502: 'Challenge Match status bonus', 503: 'Challenge Match motivation bonus',
 };
 
+const EFFECT_TARGET_NAMES = {
+  4: 'Runners in focus', 9: 'Runners ahead', 10: 'Runners behind',
+  11: 'Other team members', 20: 'Rushing runner',
+};
+
+function getEnglishSkillDescription(skill) {
+  const candidates = [skill?.desc_en, skill?.loc?.en?.desc, skill?.loc?.en?.description, skill?.endesc];
+  for (const candidate of candidates) {
+    const value = clean(candidate);
+    if (!value || value.length > 1200) continue;
+    // Some cached GameTora records accidentally contain serialized event JSON
+    // in desc_en. Reject that payload and fall through to the global EN text.
+    if ((/\\\\?"/.test(value) && /[{}\[\]]/.test(value)) || /\"(?:c|i|n|o|r|t|v)\"\s*:/.test(value)) continue;
+    return value;
+  }
+  return '';
+}
+
 function summarizeSkillEffects(skill) {
   if (!skill) return null;
-  const groups = skill.condition_groups || [];
-  const baseDuration = [...new Set(groups.map(group => group.base_time).filter(time => Number.isFinite(time) && time > 0).map(time => time / 10000))];
-  const seen = new Set();
-  const effects = groups.flatMap(group => (group.effects || []).map(effect => {
+  const groups = getGlobalEnglishConditionGroups(skill);
+  const baseDuration = [...new Set(groups.map(group => Number(group.base_time)).filter(time => Number.isFinite(time) && time > 0).map(time => time / 10000))];
+  const conditionCount = groups.length;
+  const effects = groups.flatMap((group, groupIndex) => (group.effects || []).map((effect, effectIndex) => {
     const type = Number(effect.type);
     const specialWithoutNumber = [6, 50].includes(type);
-    const value = !specialWithoutNumber && Number.isFinite(effect.value) ? effect.value / 10000 : null;
-    const key = `${type}:${value}`;
-    if (seen.has(key)) return null;
-    seen.add(key);
-    return { name: EFFECT_TYPE_NAMES[type] || `Ability type ${type}`, value };
-  }).filter(Boolean));
-  return { description: skill.endesc || skill.desc_en || '', baseDuration, effects };
+    const rawValue = Number(effect.value);
+    const value = !specialWithoutNumber && Number.isFinite(rawValue) ? rawValue / 10000 : null;
+    const target = effect.target == null ? null : Number(effect.target);
+    const targetDetails = effect.target_details == null ? null : Number(effect.target_details);
+    const targetName = EFFECT_TARGET_NAMES[target] || null;
+    const targetLabel = targetName && targetDetails === 3 && [9, 10].includes(target)
+      ? '3 ' + targetName.toLowerCase()
+      : targetName;
+    return {
+      name: EFFECT_TYPE_NAMES[type] || 'GameTora effect type ' + type,
+      value, target, targetDetails, targetLabel,
+      conditionIndex: groupIndex + 1, conditionEffectIndex: effectIndex + 1, conditionCount,
+    };
+  }));
+  return { description: getEnglishSkillDescription(skill), baseDuration, effects };
 }
 
 function isEvolutionSkill(skill) {
@@ -304,15 +353,21 @@ async function mapLimit(items, limit, fn) {
   return result;
 }
 
+function getGlobalEnglishConditionGroups(skill) {
+  const globalGroups = skill?.loc?.en?.condition_groups;
+  if (Array.isArray(globalGroups) && globalGroups.length) return globalGroups;
+  return Array.isArray(skill?.condition_groups) ? skill.condition_groups : [];
+}
+
 function summarizeTechnicalConditions(skill) {
-  return (skill?.condition_groups || []).map(group => ({ condition: group.condition || null, precondition: group.precondition || null })).filter(group => group.condition || group.precondition);
+  return getGlobalEnglishConditionGroups(skill).map(group => ({ condition: group.condition || null, precondition: group.precondition || null })).filter(group => group.condition || group.precondition);
 }
 
 function hasCompleteGrandmaster(text) {
   const charactersMatch = text.match(/export const characters = (\[[\s\S]*?\]);\s*export const skills =/);
   const skillsMatch = text.match(/export const skills = (\[[\s\S]*?\]);\s*$/);
   if (!charactersMatch || !skillsMatch) return false;
-  try { return JSON.parse(charactersMatch[1]).length === 21 && JSON.parse(skillsMatch[1]).length === 42; } catch { return false; }
+  try { return JSON.parse(charactersMatch[1]).length === 21 && JSON.parse(skillsMatch[1]).length >= 42; } catch { return false; }
 }
 
 function hasCompleteDatabase(text) {
@@ -325,6 +380,7 @@ function hasCompleteDatabase(text) {
     const characters = JSON.parse(charMatch[1]);
     const skills = JSON.parse(skillMatch[1]);
     return meta.source === 'GameTora'
+      && meta.importSchemaVersion === IMPORT_SCHEMA_VERSION
       && meta.mappingMethod === 'skills.rarity=6 + skills.char[] → character-cards.card_id'
       && meta.jpReleaseStart === START_DATE && meta.jpReleaseCutoff === CUTOFF_DATE
       && characters.length >= 40 && skills.length >= 80
@@ -461,7 +517,12 @@ async function main() {
     const cardId = Number(card.card_id);
     const charId = Number(card.char_id);
     const outfit = displayOutfit(card, cardId);
-    const valid = skillsByCardId.get(String(cardId)) || [];
+    const allValid = skillsByCardId.get(String(cardId)) || [];
+    // Keep the original two Evolution Skills for each outfit. Later GameTora
+    // additions use alternate slot suffixes (121/221/311).
+    const valid = allValid.length > 2
+      ? allValid.filter(skill => ['111', '211'].includes(keyOf(skill.id).slice(-3)))
+      : allValid;
     const unnamed = valid.filter(skill => !skillName(skill));
     for (const skill of unnamed) missingSkillIds.push({ cardId, character: row.character, outfit, skillId: keyOf(skill.id) });
     const namedSkills = valid.filter(skill => skillName(skill));
@@ -490,13 +551,13 @@ async function main() {
         previousSkillIconId: Number(previousRawSkill?.iconid) || null,
         previousSkillIcon: previousRawSkill?.iconid ? `/assets/skills/${Number(previousRawSkill.iconid)}.png` : null,
         gameSkillId: Number(skill.id),
-        evolutionReleaseDate: EVOLUTION_RELEASE_OVERRIDES.get(Number(skill.id)) || null,
+        evolutionReleaseDate: null,
         character: row.character,
         outfit,
         characterCardId: cardId,
         name: skillName(skill),
         previousSkill: previousRawSkill ? skillName(previousRawSkill) : null,
-        previousDescription: previousRawSkill?.endesc || previousRawSkill?.desc_en || null,
+        previousDescription: previousRawSkill ? getEnglishSkillDescription(previousRawSkill) || null : null,
         previousEffects: summarizeSkillEffects(previousRawSkill),
         evolutionEffects: summarizeSkillEffects(skill),
         previousTechnicalConditions: summarizeTechnicalConditions(previousRawSkill),
@@ -521,8 +582,9 @@ async function main() {
   });
   for (const skill of output) {
     const html = scheduleByCard.get(skill.characterCardId);
-    const pageDate = html ? upcomingEvolutionReleaseDate(html, skill.name) : null;
-    skill.evolutionReleaseDate = pageDate || skill.evolutionReleaseDate || null;
+    const pageDetails = html ? parseEvolutionPageDetails(html, skill.name) : { releaseDate: null, description: null };
+    skill.evolutionReleaseDate = pageDetails.releaseDate || null;
+    
   }
 
   for (const endpoint of endpointRows) {
@@ -566,23 +628,25 @@ async function main() {
   characters.sort((a, b) => a.name.localeCompare(b.name) || a.outfit.localeCompare(b.outfit));
   const metadata = {
     source: 'GameTora',
+    importSchemaVersion: IMPORT_SCHEMA_VERSION,
     sourceUrl: `${ORIGIN}/umamusume/characters`,
     manifestUrl: MANIFEST_URL,
     syncedAt: new Date().toISOString(),
-    server: 'Japan',
+    server: 'Global / EN effects; JP outfit-release dates',
     jpReleaseStart: START_DATE,
     jpReleaseCutoff: CUTOFF_DATE,
     mappingMethod: 'skills.rarity=6 + skills.char[] → character-cards.card_id',
+    effectsSource: 'GameTora loc.en.condition_groups; shared skill groups as fallback',
     characterOutfitCount: characters.length,
     evolutionSkillCount: output.length,
     endpoints: endpointSummaries,
   };
   const grandmasterCharacters = characters.filter(character => GRANDMASTER_CARD_IDS.has(Number(character.cardId)));
-  const grandmasterSkills = output.filter(skill => GRANDMASTER_CARD_IDS.has(Number(skill.characterCardId)) && GRANDMASTER_SKILL_IDS.has(Number(skill.gameSkillId))).map(skill => ({ ...skill, evolutionReleaseDate: null }));
-  if (grandmasterCharacters.length !== 21 || grandmasterSkills.length !== 42) throw new Error(`Grand Masters catalog incomplete (outfits=${grandmasterCharacters.length}, skills=${grandmasterSkills.length}).`);
-  const grandmasterMetadata = { source: 'GameTora', sourceUrl: `${ORIGIN}/umamusume/characters`, server: 'Global', scenario: 'Grand Masters', releaseStart: '2023-02-24', releaseEndExclusive: '2023-08-24', characterOutfitCount: grandmasterCharacters.length, evolutionSkillCount: grandmasterSkills.length, excludedUpcomingSkillCount: 11, syncedAt: new Date().toISOString() };
+  const grandmasterSkills = output.filter(skill => GRANDMASTER_CARD_IDS.has(Number(skill.characterCardId)));
+  if (grandmasterCharacters.length !== 21 || grandmasterSkills.length < 42) throw new Error(`Grand Masters catalog incomplete (outfits=${grandmasterCharacters.length}, skills=${grandmasterSkills.length}).`);
+  const grandmasterMetadata = { source: 'GameTora', sourceUrl: `${ORIGIN}/umamusume/characters`, server: 'Global', scenario: 'Grand Masters', releaseStart: '2023-02-24', releaseEndExclusive: '2023-08-24', characterOutfitCount: grandmasterCharacters.length, evolutionSkillCount: grandmasterSkills.length, excludedUpcomingSkillCount: 0, syncedAt: new Date().toISOString() };
   const generatedGrandmasterJs = [
-    '// Generated from GameTora Grand Masters outfits; Upcoming evolution skills are excluded.',
+    '// Generated from all GameTora Grand Masters outfits and their Evolution Skills.',
     `export const sourceUrl = ${JSON.stringify(grandmasterMetadata.sourceUrl)};`,
     `export const metadata = ${JSON.stringify(grandmasterMetadata, null, 2)};`,
     `export const characters = ${JSON.stringify(grandmasterCharacters, null, 2)};`,

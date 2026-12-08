@@ -8,8 +8,9 @@
     "releaseEndExclusive": "2023-08-24",
     "characterOutfitCount": 21,
     "evolutionSkillCount": 42,
-    "excludedUpcomingSkillCount": 11,
-    "syncedAt": "2026-11-18T08:18:09.474Z"
+    "excludedUpcomingSkillCount": 0,
+    "syncedAt": "2026-12-06T06:57:24.897Z",
+    "effectsSource": "GameTora loc.en.condition_groups; shared skill groups as fallback"
   },
   "characters": [
     {
@@ -226,6 +227,10 @@
   "skills": [
     {
       "id": "103202-103202211",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 103202211,
       "evolutionReleaseDate": null,
       "character": "Agnes Tachyon",
@@ -233,41 +238,53 @@
       "characterCardId": 103202,
       "name": "Blinding Luxon",
       "previousSkill": "Unstoppable",
-      "previousDescription": "Leader・At a random point during the Middle Leg, your speed will increase",
+      "previousDescription": "Increase velocity mid-race. (Pace Chaser)",
       "previousEffects": {
-        "description": "Leader・At a random point during the Middle Leg, your speed will increase",
+        "description": "Increase velocity mid-race. (Pace Chaser)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Leader・At a random point in the Middle Leg, your speed will increase; [bonus effect under investigation]",
+        "description": "Increase velocity mid-race. Increase this skill's effectiveness based on how high the Speed attribute is. (Pace Chaser)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Target speed",
-            "value": 0.05
+            "value": 0.05,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/103202.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/103202-agnes-tachyon",
-      "releaseDate": "2023-07-31",
-      "source": "https://gametora.com/umamusume/characters/103202-agnes-tachyon",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "phase_random==1&running_style==2",
@@ -280,11 +297,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/103202.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/103202-agnes-tachyon",
+      "releaseDate": "2023-07-31",
+      "source": "https://gametora.com/umamusume/characters/103202-agnes-tachyon"
     },
     {
       "id": "103202-103202111",
+      "skillIconId": 10016,
+      "skillIcon": "/assets/skills/10016.png",
+      "previousSkillIconId": 10012,
+      "previousSkillIcon": "/assets/skills/10012.png",
       "gameSkillId": 103202111,
       "evolutionReleaseDate": null,
       "character": "Agnes Tachyon",
@@ -292,41 +315,59 @@
       "characterCardId": 103202,
       "name": "Devil's Laplace",
       "previousSkill": "Singularity",
-      "previousDescription": "Leader・Medium・If your Speed stat is at least 1200, it will further increase by 60; bonus 20 Speed if your Wisdom is also at least 1200",
+      "previousDescription": "Increase Speed when the Speed attribute greatly exceeds a certain amount. If the Wit attribute also greatly exceeds that amount, increase Speed greatly instead. (Pace, Medium)",
       "previousEffects": {
-        "description": "Leader・Medium・If your Speed stat is at least 1200, it will further increase by 60; bonus 20 Speed if your Wisdom is also at least 1200",
+        "description": "Increase Speed when the Speed attribute greatly exceeds a certain amount. If the Wit attribute also greatly exceeds that amount, increase Speed greatly instead. (Pace, Medium)",
         "baseDuration": [],
         "effects": [
           {
             "name": "Speed stat",
-            "value": 80
+            "value": 80,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
           },
           {
             "name": "Speed stat",
-            "value": 60
+            "value": 60,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 2,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Leader・Medium・If your Speed stat is at least 1200, it will further increase by 80; bonus 20 Speed if your Wisdom is also at least 1200",
+        "description": "Greatly increase Speed when the Speed attribute greatly exceeds a certain amount. If the Wit attribute also greatly exceeds that amount, increase Speed massively instead. (Pace, Medium)",
         "baseDuration": [],
         "effects": [
           {
             "name": "Speed stat",
-            "value": 100
+            "value": 100,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
           },
           {
             "name": "Speed stat",
-            "value": 80
+            "value": 80,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 2,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
           }
         ]
       },
-      "portrait": "/assets/characters/103202.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/103202-agnes-tachyon",
-      "releaseDate": "2023-07-31",
-      "source": "https://gametora.com/umamusume/characters/103202-agnes-tachyon",
-      "skillIconId": 10016,
-      "skillIcon": "/assets/skills/10016.png",
       "previousTechnicalConditions": [
         {
           "condition": "running_style==2&distance_type==3&base_speed>=1200&base_wiz>=1200",
@@ -347,11 +388,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 10012,
-      "previousSkillIcon": "/assets/skills/10012.png"
+      "portrait": "/assets/characters/103202.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/103202-agnes-tachyon",
+      "releaseDate": "2023-07-31",
+      "source": "https://gametora.com/umamusume/characters/103202-agnes-tachyon"
     },
     {
       "id": "105302-105302111",
+      "skillIconId": 20046,
+      "skillIcon": "/assets/skills/20046.png",
+      "previousSkillIconId": 20042,
+      "previousSkillIcon": "/assets/skills/20042.png",
       "gameSkillId": 105302111,
       "evolutionReleaseDate": null,
       "character": "Bamboo Memory",
@@ -359,21 +406,27 @@
       "characterCardId": 105302,
       "name": "Red-Hot Transforma-Runner!",
       "previousSkill": "On Your Left!",
-      "previousDescription": "Betweener・During the first half of the Final Leg, if you're not in the front, your acceleration will increase",
+      "previousDescription": "Increase acceleration when positioned midpack or further back in the early part of late-race. (Late Surger)",
       "previousEffects": {
-        "description": "Betweener・During the first half of the Final Leg, if you're not in the front, your acceleration will increase",
+        "description": "Increase acceleration when positioned midpack or further back in the early part of late-race. (Late Surger)",
         "baseDuration": [
           1.8
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Betweener・During the first half of the Final Leg, if you're not in the front, your acceleration will increase; then, when there's 200 m remaining in the race, your speed will slightly increase",
+        "description": "Increase acceleration when positioned midpack or further back in the early part of late-race. Then, slightly increase velocity when there's 200m remaining. (Late Surger)",
         "baseDuration": [
           1.8,
           3
@@ -381,20 +434,26 @@
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
           },
           {
             "name": "Target speed",
-            "value": 0.15
+            "value": 0.15,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 2,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
           }
         ]
       },
-      "portrait": "/assets/characters/105302.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/105302-bamboo-memory",
-      "releaseDate": "2023-06-29",
-      "source": "https://gametora.com/umamusume/characters/105302-bamboo-memory",
-      "skillIconId": 20046,
-      "skillIcon": "/assets/skills/20046.png",
       "previousTechnicalConditions": [
         {
           "condition": "running_style==3&phase_firsthalf_random==2&order_rate>=40",
@@ -411,11 +470,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20042,
-      "previousSkillIcon": "/assets/skills/20042.png"
+      "portrait": "/assets/characters/105302.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/105302-bamboo-memory",
+      "releaseDate": "2023-06-29",
+      "source": "https://gametora.com/umamusume/characters/105302-bamboo-memory"
     },
     {
       "id": "105302-105302211",
+      "skillIconId": 20046,
+      "skillIcon": "/assets/skills/20046.png",
+      "previousSkillIconId": 20042,
+      "previousSkillIcon": "/assets/skills/20042.png",
       "gameSkillId": 105302211,
       "evolutionReleaseDate": null,
       "character": "Bamboo Memory",
@@ -423,41 +488,53 @@
       "characterCardId": 105302,
       "name": "Ultimate Ultra-Sprint!",
       "previousSkill": "Turbo Sprint",
-      "previousDescription": "Short・At a random point during the Final Leg, your acceleration will increase",
+      "previousDescription": "Increase acceleration late-race. (Sprint)",
       "previousEffects": {
-        "description": "Short・At a random point during the Final Leg, your acceleration will increase",
+        "description": "Increase acceleration late-race. (Sprint)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Short・At a random point during the Final Leg, your acceleration will increase; then, when there's 200 m remaining in the race, your speed will slightly increase",
+        "description": "Increase acceleration late-race. Then, slightly increase velocity when there's 200m remaining. (Sprint)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
           },
           {
             "name": "Target speed",
-            "value": 0.15
+            "value": 0.15,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 2,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
           }
         ]
       },
-      "portrait": "/assets/characters/105302.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/105302-bamboo-memory",
-      "releaseDate": "2023-06-29",
-      "source": "https://gametora.com/umamusume/characters/105302-bamboo-memory",
-      "skillIconId": 20046,
-      "skillIcon": "/assets/skills/20046.png",
       "previousTechnicalConditions": [
         {
           "condition": "distance_type==1&phase_random==2",
@@ -474,11 +551,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20042,
-      "previousSkillIcon": "/assets/skills/20042.png"
+      "portrait": "/assets/characters/105302.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/105302-bamboo-memory",
+      "releaseDate": "2023-06-29",
+      "source": "https://gametora.com/umamusume/characters/105302-bamboo-memory"
     },
     {
       "id": "108501-108501211",
+      "skillIconId": 20046,
+      "skillIcon": "/assets/skills/20046.png",
+      "previousSkillIconId": 20042,
+      "previousSkillIcon": "/assets/skills/20042.png",
       "gameSkillId": 108501211,
       "evolutionReleaseDate": null,
       "character": "Daiichi Ruby",
@@ -486,44 +569,56 @@
       "characterCardId": 108501,
       "name": "Always the Most Brilliant",
       "previousSkill": "Lightning Surge",
-      "previousDescription": "Short/Mile・If you're not in the front and about to overtake someone during the Final Leg, your acceleration will increase",
+      "previousDescription": "Increase acceleration when trying to pass another runner from the back late-race. (Sprint/Mile)",
       "previousEffects": {
-        "description": "Short/Mile・If you're not in the front and about to overtake someone during the Final Leg, your acceleration will increase",
+        "description": "Increase acceleration when trying to pass another runner from the back late-race. (Sprint/Mile)",
         "baseDuration": [
           2
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Short/Mile・If you're not in the front and about to overtake someone during the Final Leg, your acceleration will increase and you will slow down the closest girl ahead of you",
+        "description": "Increase acceleration and slightly intimidate runners ahead when trying to pass from toward the back late-race. (Sprint/Mile)",
         "baseDuration": [
           2
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Current speed",
-            "value": -0.15
+            "value": -0.15,
+            "target": 9,
+            "targetDetails": 1,
+            "targetLabel": "Runners ahead",
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/108501.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/108501-daiichi-ruby",
-      "releaseDate": "2023-03-10",
-      "source": "https://gametora.com/umamusume/characters/108501-daiichi-ruby",
-      "skillIconId": 20046,
-      "skillIcon": "/assets/skills/20046.png",
       "previousTechnicalConditions": [
         {
-          "condition": "distance_type==1&phase>=2&order_rate>=40&is_overtake==1@distance_type==2&phase>=2&order_rate>=40&is_overtake==1",
+          "condition": "distance_type==1&phase>=2&order_rate>=50&is_overtake==1@distance_type==2&phase>=2&order_rate>=50&is_overtake==1",
           "precondition": null
         }
       ],
@@ -533,11 +628,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20042,
-      "previousSkillIcon": "/assets/skills/20042.png"
+      "portrait": "/assets/characters/108501.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/108501-daiichi-ruby",
+      "releaseDate": "2023-03-10",
+      "source": "https://gametora.com/umamusume/characters/108501-daiichi-ruby"
     },
     {
       "id": "108501-108501111",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 108501111,
       "evolutionReleaseDate": null,
       "character": "Daiichi Ruby",
@@ -545,45 +646,83 @@
       "characterCardId": 108501,
       "name": "Ever Graceful",
       "previousSkill": "Vying for the Throne",
-      "previousDescription": "Betweener・At a random point on the Final Corner, if you're not in the front, your speed will increase, and you will slow down three closest girls both ahead and behind you",
+      "previousDescription": "When positioned midpack or further back on the final corner, slightly decrease the velocity of 3 runners ahead and 3 behind. Increase skill user's velocity. (Late Surger)",
       "previousEffects": {
-        "description": "Betweener・At a random point on the Final Corner, if you're not in the front, your speed will increase, and you will slow down three closest girls both ahead and behind you",
+        "description": "When positioned midpack or further back on the final corner, slightly decrease the velocity of 3 runners ahead and 3 behind. Increase skill user's velocity. (Late Surger)",
         "baseDuration": [
           1.8
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Current speed",
-            "value": -0.15
+            "value": -0.15,
+            "target": 9,
+            "targetDetails": 3,
+            "targetLabel": "3 runners ahead",
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
+          },
+          {
+            "name": "Current speed",
+            "value": -0.15,
+            "target": 10,
+            "targetDetails": 3,
+            "targetLabel": "3 runners behind",
+            "conditionIndex": 1,
+            "conditionEffectIndex": 3,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Betweener・At a random point on the Final Corner, if you're not in the front, your speed will greatly increase, and you will slow down three closest girls both ahead and behind you",
+        "description": "When positioned midpack or further back on the final corner, slightly decrease the velocity of 3 runners ahead and 3 behind. Greatly increase own velocity. (Late Surger)",
         "baseDuration": [
           1.8
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.45
+            "value": 0.45,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Current speed",
-            "value": -0.15
+            "value": -0.15,
+            "target": 9,
+            "targetDetails": 3,
+            "targetLabel": "3 runners ahead",
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
+          },
+          {
+            "name": "Current speed",
+            "value": -0.15,
+            "target": 10,
+            "targetDetails": 3,
+            "targetLabel": "3 runners behind",
+            "conditionIndex": 1,
+            "conditionEffectIndex": 3,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/108501.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/108501-daiichi-ruby",
-      "releaseDate": "2023-03-10",
-      "source": "https://gametora.com/umamusume/characters/108501-daiichi-ruby",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "running_style==3&order_rate>=40&is_finalcorner_random==1",
@@ -596,11 +735,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/108501.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/108501-daiichi-ruby",
+      "releaseDate": "2023-03-10",
+      "source": "https://gametora.com/umamusume/characters/108501-daiichi-ruby"
     },
     {
       "id": "101202-101202211",
+      "skillIconId": 20046,
+      "skillIcon": "/assets/skills/20046.png",
+      "previousSkillIconId": 20042,
+      "previousSkillIcon": "/assets/skills/20042.png",
       "gameSkillId": 101202211,
       "evolutionReleaseDate": null,
       "character": "Hishi Amazon",
@@ -608,37 +753,43 @@
       "characterCardId": 101202,
       "name": "Cake-Cuttin' Time!",
       "previousSkill": "Razor-Sharp Steps",
-      "previousDescription": "Chaser・If you stay in the back of the pack without panicking (kakari) for the first 2/3 of the race, your acceleration will increase in the first half of the Final Leg",
+      "previousDescription": "Increase acceleration in the early part of late-race if the skill user stayed toward the back without rushing until the start of late-race. (End Closer)",
       "previousEffects": {
-        "description": "Chaser・If you stay in the back of the pack without panicking (kakari) for the first 2/3 of the race, your acceleration will increase in the first half of the Final Leg",
+        "description": "Increase acceleration in the early part of late-race if the skill user stayed toward the back without rushing until the start of late-race. (End Closer)",
         "baseDuration": [
           1.2
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Chaser・Medium・If you don't panic (kakari) for the first 2/3 of the race, your acceleration will increase in the first half of the Final Leg",
+        "description": "Increase acceleration for a medium duration in the early part of late-race if the skill user reached late-race without rushing. (End, Medium)",
         "baseDuration": [
           4
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/101202.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/101202-hishi-amazon",
-      "releaseDate": "2023-05-29",
-      "source": "https://gametora.com/umamusume/characters/101202-hishi-amazon",
-      "skillIconId": 20046,
-      "skillIcon": "/assets/skills/20046.png",
       "previousTechnicalConditions": [
         {
           "condition": "running_style==4&phase_firsthalf_random==2",
@@ -651,11 +802,17 @@
           "precondition": "distance_rate>=66&temptation_count==0"
         }
       ],
-      "previousSkillIconId": 20042,
-      "previousSkillIcon": "/assets/skills/20042.png"
+      "portrait": "/assets/characters/101202.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/101202-hishi-amazon",
+      "releaseDate": "2023-05-29",
+      "source": "https://gametora.com/umamusume/characters/101202-hishi-amazon"
     },
     {
       "id": "101202-101202111",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 101202111,
       "evolutionReleaseDate": null,
       "character": "Hishi Amazon",
@@ -663,40 +820,46 @@
       "characterCardId": 101202,
       "name": "Engaging Engine!",
       "previousSkill": "Daring Strike",
-      "previousDescription": "Chaser・If you're not in the front at a random point during the Middle Leg, your speed will increase",
+      "previousDescription": "Moderately increase velocity for a medium duration when positioned toward the back mid-race. (End Closer)",
       "previousEffects": {
-        "description": "Chaser・If you're not in the front at a random point during the Middle Leg, your speed will increase",
+        "description": "Moderately increase velocity for a medium duration when positioned toward the back mid-race. (End Closer)",
         "baseDuration": [
           4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.25
+            "value": 0.25,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Chaser・If you're not in the front at a random point during the Middle Leg, your speed will increase",
+        "description": "Increase velocity for a medium duration when positioned toward the back mid-race. (End Closer)",
         "baseDuration": [
           4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/101202.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/101202-hishi-amazon",
-      "releaseDate": "2023-05-29",
-      "source": "https://gametora.com/umamusume/characters/101202-hishi-amazon",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
-          "condition": "running_style==4&phase_random==1&order_rate>=40",
+          "condition": "running_style==4&phase_random==1&order_rate>=50",
           "precondition": null
         }
       ],
@@ -706,11 +869,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/101202.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/101202-hishi-amazon",
+      "releaseDate": "2023-05-29",
+      "source": "https://gametora.com/umamusume/characters/101202-hishi-amazon"
     },
     {
       "id": "110601-110601211",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 110601211,
       "evolutionReleaseDate": null,
       "character": "Hishi Miracle",
@@ -718,37 +887,43 @@
       "characterCardId": 110601,
       "name": "Collect All the Little Miracles",
       "previousSkill": "A Journey in a Step",
-      "previousDescription": "Betweener・If you're not in the front at a random point during the Middle Leg, your speed will slightly increase",
+      "previousDescription": "Moderately increase velocity for a medium duration when positioned midpack mid-race. (Late Surger)",
       "previousEffects": {
-        "description": "Betweener・If you're not in the front at a random point during the Middle Leg, your speed will slightly increase",
+        "description": "Moderately increase velocity for a medium duration when positioned midpack mid-race. (Late Surger)",
         "baseDuration": [
           4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.25
+            "value": 0.25,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Betweener・If you're not in the front at a random point during the Middle Leg, your speed will increase",
+        "description": "Increase velocity for a medium duration when positioned midpack mid-race. (Late Surger)",
         "baseDuration": [
           4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/110601.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/110601-hishi-miracle",
-      "releaseDate": "2023-05-10",
-      "source": "https://gametora.com/umamusume/characters/110601-hishi-miracle",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "running_style==3&phase_random==1&order_rate>=40",
@@ -761,11 +936,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/110601.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/110601-hishi-miracle",
+      "releaseDate": "2023-05-10",
+      "source": "https://gametora.com/umamusume/characters/110601-hishi-miracle"
     },
     {
       "id": "110601-110601111",
+      "skillIconId": 20026,
+      "skillIcon": "/assets/skills/20026.png",
+      "previousSkillIconId": 20022,
+      "previousSkillIcon": "/assets/skills/20022.png",
       "gameSkillId": 110601111,
       "evolutionReleaseDate": null,
       "character": "Hishi Miracle",
@@ -773,33 +954,39 @@
       "characterCardId": 110601,
       "name": "No Pressure, No Rush",
       "previousSkill": "Relax",
-      "previousDescription": "Betweener・At a random point during the Middle Leg, if you're not in the front, your stamina will recover",
+      "previousDescription": "Recover endurance when positioned midpack or further back mid-race. (Late Surger)",
       "previousEffects": {
-        "description": "Betweener・At a random point during the Middle Leg, if you're not in the front, your stamina will recover",
+        "description": "Recover endurance when positioned midpack or further back mid-race. (Late Surger)",
         "baseDuration": [],
         "effects": [
           {
             "name": "Stamina recovery",
-            "value": 0.055
+            "value": 0.055,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Betweener・At a random point during the Middle Leg, if you're not in the front, your stamina will greatly recover",
+        "description": "Greatly recover endurance when positioned midpack or further back mid-race. (Late Surger)",
         "baseDuration": [],
         "effects": [
           {
             "name": "Stamina recovery",
-            "value": 0.075
+            "value": 0.075,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/110601.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/110601-hishi-miracle",
-      "releaseDate": "2023-05-10",
-      "source": "https://gametora.com/umamusume/characters/110601-hishi-miracle",
-      "skillIconId": 20026,
-      "skillIcon": "/assets/skills/20026.png",
       "previousTechnicalConditions": [
         {
           "condition": "running_style==3&phase_random==1&order_rate>=40",
@@ -812,11 +999,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20022,
-      "previousSkillIcon": "/assets/skills/20022.png"
+      "portrait": "/assets/characters/110601.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/110601-hishi-miracle",
+      "releaseDate": "2023-05-10",
+      "source": "https://gametora.com/umamusume/characters/110601-hishi-miracle"
     },
     {
       "id": "110401-110401111",
+      "skillIconId": 20046,
+      "skillIcon": "/assets/skills/20046.png",
+      "previousSkillIconId": 20042,
+      "previousSkillIcon": "/assets/skills/20042.png",
       "gameSkillId": 110401111,
       "evolutionReleaseDate": null,
       "character": "Katsuragi Ace",
@@ -824,40 +1017,46 @@
       "characterCardId": 110401,
       "name": "Aced It!",
       "previousSkill": "Taking the Lead",
-      "previousDescription": "Runner・At the start of the race, your acceleration will increase",
+      "previousDescription": "Increase ability to go to the front early-race. (Front Runner)",
       "previousEffects": {
-        "description": "Runner・At the start of the race, your acceleration will increase",
+        "description": "Increase ability to go to the front early-race. (Front Runner)",
         "baseDuration": [
           1.2
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Runner・At the start of the race, your acceleration will greatly increase",
+        "description": "Greatly increase acceleration in the start dash. (Front Runner)",
         "baseDuration": [
           1.2
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.5
+            "value": 0.5,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/110401.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/110401-katsuragi-ace",
-      "releaseDate": "2023-07-10",
-      "source": "https://gametora.com/umamusume/characters/110401-katsuragi-ace",
-      "skillIconId": 20046,
-      "skillIcon": "/assets/skills/20046.png",
       "previousTechnicalConditions": [
         {
-          "condition": "running_style==1&always==1",
+          "condition": "running_style==1&phase==0",
           "precondition": null
         }
       ],
@@ -867,11 +1066,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20042,
-      "previousSkillIcon": "/assets/skills/20042.png"
+      "portrait": "/assets/characters/110401.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/110401-katsuragi-ace",
+      "releaseDate": "2023-07-10",
+      "source": "https://gametora.com/umamusume/characters/110401-katsuragi-ace"
     },
     {
       "id": "110401-110401211",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 110401211,
       "evolutionReleaseDate": null,
       "character": "Katsuragi Ace",
@@ -879,44 +1084,56 @@
       "characterCardId": 110401,
       "name": "Runnin' the Race Solo",
       "previousSkill": "Can't Even Catch My Shadow",
-      "previousDescription": "Runner・If you're in the lead during the Final Straight with another girl right behind you, your speed will increase significantly",
+      "previousDescription": "Greatly increase velocity when leading on the final straight and there's another runner within 1 length behind. (Front Runner)",
       "previousEffects": {
-        "description": "Runner・If you're in the lead during the Final Straight with another girl right behind you, your speed will increase significantly",
+        "description": "Greatly increase velocity when leading on the final straight and there's another runner within 1 length behind. (Front Runner)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.45
+            "value": 0.45,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Runner・If anytime during the Middle Leg you were in the lead by at least 3 lengths, then if you're in the lead on the Final Straight, your speed will increase; in Medium Tokyo races, it will increase tremendously",
+        "description": "If the skill user led by a large margin mid-race, greatly increase velocity when leading on the final straight. Increase this skill's effectiveness in medium races at Tokyo Racecourse. (Front Runner)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.55
+            "value": 0.55,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
           },
           {
             "name": "Target speed",
-            "value": 0.45
+            "value": 0.45,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 2,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
           }
         ]
       },
-      "portrait": "/assets/characters/110401.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/110401-katsuragi-ace",
-      "releaseDate": "2023-07-10",
-      "source": "https://gametora.com/umamusume/characters/110401-katsuragi-ace",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
-          "condition": "running_style==1&is_last_straight==1&order==1&bashin_diff_behind<=1",
+          "condition": "running_style==1&is_finalcorner==1&corner==0&order==1&bashin_diff_behind<=1",
           "precondition": null
         }
       ],
@@ -930,11 +1147,17 @@
           "precondition": "phase==1&bashin_diff_behind>=3&order==1"
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/110401.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/110401-katsuragi-ace",
+      "releaseDate": "2023-07-10",
+      "source": "https://gametora.com/umamusume/characters/110401-katsuragi-ace"
     },
     {
       "id": "105501-105501211",
+      "skillIconId": 20046,
+      "skillIcon": "/assets/skills/20046.png",
+      "previousSkillIconId": 20042,
+      "previousSkillIcon": "/assets/skills/20042.png",
       "gameSkillId": 105501211,
       "evolutionReleaseDate": null,
       "character": "Marvelous Sunday",
@@ -942,49 +1165,93 @@
       "characterCardId": 105501,
       "name": "Make the World Marvelous ☆",
       "previousSkill": "No Stopping Me!",
-      "previousDescription": "If there's another girl right in front of you during your last spurt, your acceleration and lane movement speed will increase",
+      "previousDescription": "Increase maneuverability when the way ahead is blocked in the last spurt.",
       "previousEffects": {
-        "description": "If there's another girl right in front of you during your last spurt, your acceleration and lane movement speed will increase",
+        "description": "Increase maneuverability when the way ahead is blocked in the last spurt.",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Lane movement speed",
-            "value": 0.025
+            "value": 0.025,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "If there's another girl right in front of you during the Last Spurt, your acceleration and lane movement speed will increase; if there's at least 600 remaining, you will also get a speed boost",
+        "description": "Increase maneuverability when the way ahead is blocked during the last spurt. If the skill user is far from the finish, also slightly surge ahead.",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
           },
           {
             "name": "Lane movement speed",
-            "value": 0.025
+            "value": 0.025,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 2
           },
           {
             "name": "Current speed",
-            "value": 0.15
+            "value": 0.15,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 3,
+            "conditionCount": 2
+          },
+          {
+            "name": "Acceleration",
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 2,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
+          },
+          {
+            "name": "Lane movement speed",
+            "value": 0.025,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 2,
+            "conditionEffectIndex": 2,
+            "conditionCount": 2
           }
         ]
       },
-      "portrait": "/assets/characters/105501.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/105501-marvelous-sunday",
-      "releaseDate": "2023-06-19",
-      "source": "https://gametora.com/umamusume/characters/105501-marvelous-sunday",
-      "skillIconId": 20046,
-      "skillIcon": "/assets/skills/20046.png",
       "previousTechnicalConditions": [
         {
           "condition": "infront_near_lane_time>=1&is_lastspurt==1&hp_per>=1",
@@ -1001,11 +1268,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20042,
-      "previousSkillIcon": "/assets/skills/20042.png"
+      "portrait": "/assets/characters/105501.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/105501-marvelous-sunday",
+      "releaseDate": "2023-06-19",
+      "source": "https://gametora.com/umamusume/characters/105501-marvelous-sunday"
     },
     {
       "id": "105501-105501111",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 105501111,
       "evolutionReleaseDate": null,
       "character": "Marvelous Sunday",
@@ -1013,40 +1286,46 @@
       "characterCardId": 105501,
       "name": "Marvelous ☆ Thrill",
       "previousSkill": "Elated",
-      "previousDescription": "Medium・If you're not in the front at a random point during the Middle Leg, your speed will increase",
+      "previousDescription": "When positioned toward the back mid-race, increase velocity. (Medium)",
       "previousEffects": {
-        "description": "Medium・If you're not in the front at a random point during the Middle Leg, your speed will increase",
+        "description": "When positioned toward the back mid-race, increase velocity. (Medium)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Medium・If you're not in the front at a random point during the Middle Leg, your speed will greatly increase",
+        "description": "Greatly increase velocity when positioned toward the back mid-race. (Medium)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.45
+            "value": 0.45,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/105501.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/105501-marvelous-sunday",
-      "releaseDate": "2023-06-19",
-      "source": "https://gametora.com/umamusume/characters/105501-marvelous-sunday",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
-          "condition": "distance_type==3&phase_random==1&order_rate>=40",
+          "condition": "distance_type==3&phase_random==1&order_rate>=50",
           "precondition": null
         }
       ],
@@ -1056,11 +1335,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/105501.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/105501-marvelous-sunday",
+      "releaseDate": "2023-06-19",
+      "source": "https://gametora.com/umamusume/characters/105501-marvelous-sunday"
     },
     {
       "id": "106202-106202111",
+      "skillIconId": 20026,
+      "skillIcon": "/assets/skills/20026.png",
+      "previousSkillIconId": 20022,
+      "previousSkillIcon": "/assets/skills/20022.png",
       "gameSkillId": 106202111,
       "evolutionReleaseDate": null,
       "character": "Matikanetannhauser",
@@ -1068,33 +1353,39 @@
       "characterCardId": 106202,
       "name": "Positive Smile",
       "previousSkill": "Lie in Wait",
-      "previousDescription": "Betweener・During the second half of the Opening Leg, if you're not in the front, your stamina will recover",
+      "previousDescription": "Recover endurance when positioned midpack or further back upon approaching mid-race. (Late Surger)",
       "previousEffects": {
-        "description": "Betweener・During the second half of the Opening Leg, if you're not in the front, your stamina will recover",
+        "description": "Recover endurance when positioned midpack or further back upon approaching mid-race. (Late Surger)",
         "baseDuration": [],
         "effects": [
           {
             "name": "Stamina recovery",
-            "value": 0.055
+            "value": 0.055,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Betweener・During the first half of the Middle Leg, your stamina will greatly recover",
+        "description": "Greatly recover endurance in the early part of mid-race. (Late Surger)",
         "baseDuration": [],
         "effects": [
           {
             "name": "Stamina recovery",
-            "value": 0.075
+            "value": 0.075,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/106202.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/106202-matikanetannhauser",
-      "releaseDate": "2023-04-28",
-      "source": "https://gametora.com/umamusume/characters/106202-matikanetannhauser",
-      "skillIconId": 20026,
-      "skillIcon": "/assets/skills/20026.png",
       "previousTechnicalConditions": [
         {
           "condition": "running_style==3&phase_laterhalf_random==0&order_rate>=40",
@@ -1107,11 +1398,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20022,
-      "previousSkillIcon": "/assets/skills/20022.png"
+      "portrait": "/assets/characters/106202.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/106202-matikanetannhauser",
+      "releaseDate": "2023-04-28",
+      "source": "https://gametora.com/umamusume/characters/106202-matikanetannhauser"
     },
     {
       "id": "106202-106202211",
+      "skillIconId": 20046,
+      "skillIcon": "/assets/skills/20046.png",
+      "previousSkillIconId": 20042,
+      "previousSkillIcon": "/assets/skills/20042.png",
       "gameSkillId": 106202211,
       "evolutionReleaseDate": null,
       "character": "Matikanetannhauser",
@@ -1119,37 +1416,43 @@
       "characterCardId": 106202,
       "name": "Turning Things Right Around!",
       "previousSkill": "From the Brink",
-      "previousDescription": "Medium・During the first half of the Final Leg, if you're not near the front, your acceleration will increase",
+      "previousDescription": "Increase acceleration when positioned midpack or further back in the early part of late-race. (Medium)",
       "previousEffects": {
-        "description": "Medium・During the first half of the Final Leg, if you're not near the front, your acceleration will increase",
+        "description": "Increase acceleration when positioned midpack or further back in the early part of late-race. (Medium)",
         "baseDuration": [
           1.8
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Medium・During the first half of the Final Leg, if you're not in the front, your acceleration will increase",
+        "description": "Increase acceleration for a medium duration when positioned midpack or further back in the early part of late-race. (Medium)",
         "baseDuration": [
           4
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/106202.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/106202-matikanetannhauser",
-      "releaseDate": "2023-04-28",
-      "source": "https://gametora.com/umamusume/characters/106202-matikanetannhauser",
-      "skillIconId": 20046,
-      "skillIcon": "/assets/skills/20046.png",
       "previousTechnicalConditions": [
         {
           "condition": "distance_type==3&phase_firsthalf_random==2&order_rate>=40",
@@ -1162,11 +1465,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20042,
-      "previousSkillIcon": "/assets/skills/20042.png"
+      "portrait": "/assets/characters/106202.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/106202-matikanetannhauser",
+      "releaseDate": "2023-04-28",
+      "source": "https://gametora.com/umamusume/characters/106202-matikanetannhauser"
     },
     {
       "id": "107102-107102111",
+      "skillIconId": 20026,
+      "skillIcon": "/assets/skills/20026.png",
+      "previousSkillIconId": 20022,
+      "previousSkillIcon": "/assets/skills/20022.png",
       "gameSkillId": 107102111,
       "evolutionReleaseDate": null,
       "character": "Mejiro Ardan",
@@ -1174,39 +1483,51 @@
       "characterCardId": 107102,
       "name": "Elegant Phosphorescence",
       "previousSkill": "Indomitable",
-      "previousDescription": "If someone overtakes you during the Middle Leg, your stamina will recover",
+      "previousDescription": "Recover endurance when passed by another runner mid-race.",
       "previousEffects": {
-        "description": "If someone overtakes you during the Middle Leg, your stamina will recover",
+        "description": "Recover endurance when passed by another runner mid-race.",
         "baseDuration": [],
         "effects": [
           {
             "name": "Stamina recovery",
-            "value": 0.055
+            "value": 0.055,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Leader・During the second half of the Middle Leg, your speed will slightly increase and your stamina will recover",
+        "description": "Recover endurance and slightly increase velocity upon approaching late-race. (Pace Chaser)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Stamina recovery",
-            "value": 0.055
+            "value": 0.055,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Target speed",
-            "value": 0.15
+            "value": 0.15,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/107102.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/107102-mejiro-ardan",
-      "releaseDate": "2023-03-29",
-      "source": "https://gametora.com/umamusume/characters/107102-mejiro-ardan",
-      "skillIconId": 20026,
-      "skillIcon": "/assets/skills/20026.png",
       "previousTechnicalConditions": [
         {
           "condition": "phase==1&change_order_onetime>0",
@@ -1219,11 +1540,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20022,
-      "previousSkillIcon": "/assets/skills/20022.png"
+      "portrait": "/assets/characters/107102.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/107102-mejiro-ardan",
+      "releaseDate": "2023-03-29",
+      "source": "https://gametora.com/umamusume/characters/107102-mejiro-ardan"
     },
     {
       "id": "107102-107102211",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 107102211,
       "evolutionReleaseDate": null,
       "character": "Mejiro Ardan",
@@ -1231,41 +1558,53 @@
       "characterCardId": 107102,
       "name": "Fleeting Afterglow",
       "previousSkill": "Flash Forward",
-      "previousDescription": "Medium・At a random point on a random straight, your speed will increase",
+      "previousDescription": "Increase velocity on a straight. (Medium)",
       "previousEffects": {
-        "description": "Medium・At a random point on a random straight, your speed will increase",
+        "description": "Increase velocity on a straight. (Medium)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Leader・Medium・On the Final Straight during the Final Leg, use a little extra stamina to tremendously increase your speed",
+        "description": "Moderately expend endurance to massively increase velocity on a straight during the last spurt. (Pace, Medium)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.55
+            "value": 0.55,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Stamina recovery",
-            "value": -0.02
+            "value": -0.02,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/107102.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/107102-mejiro-ardan",
-      "releaseDate": "2023-03-29",
-      "source": "https://gametora.com/umamusume/characters/107102-mejiro-ardan",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "distance_type==3&straight_random==1",
@@ -1278,11 +1617,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/107102.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/107102-mejiro-ardan",
+      "releaseDate": "2023-03-29",
+      "source": "https://gametora.com/umamusume/characters/107102-mejiro-ardan"
     },
     {
       "id": "105701-105701111",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 105701111,
       "evolutionReleaseDate": null,
       "character": "Mr. C.B.",
@@ -1290,54 +1635,66 @@
       "characterCardId": 105701,
       "name": "Soaring Steps",
       "previousSkill": "Beautiful Form",
-      "previousDescription": "Medium/Long・At a random point during the third corner, if you're not in the front, your will get a speed boost",
+      "previousDescription": "Surge ahead when positioned toward the back on a third corner just before the final corner. (Medium/Long)",
       "previousEffects": {
-        "description": "Medium/Long・At a random point during the third corner, if you're not in the front, your will get a speed boost",
+        "description": "Surge ahead when positioned toward the back on a third corner just before the final corner. (Medium/Long)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Current speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Medium/Long・If you're not in the front during the 3rd corner, your speed will greatly increase",
+        "description": "Greatly surge ahead when positioned toward the back on a third corner just before the final corner. (Medium/Long)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Current speed",
-            "value": 0.45
+            "value": 0.45,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/105701.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/105701-mr-cb",
-      "releaseDate": "2023-02-24",
-      "source": "https://gametora.com/umamusume/characters/105701-mr-cb",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
-          "condition": "distance_type==3&corner_random==3&order_rate>=40@distance_type==4&corner_random==3&order_rate>=40",
+          "condition": "distance_type==3&corner_random==3&order_rate>=50@distance_type==4&corner_random==3&order_rate>=50",
           "precondition": null
         }
       ],
       "evolutionTechnicalConditions": [
         {
-          "condition": "distance_type==3&corner_random==3&order_rate>=40@distance_type==4&corner_random==3&order_rate>=40",
+          "condition": "distance_type==3&corner_random==3&order_rate>=50@distance_type==4&corner_random==3&order_rate>=50",
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/105701.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/105701-mr-cb",
+      "releaseDate": "2023-02-24",
+      "source": "https://gametora.com/umamusume/characters/105701-mr-cb"
     },
     {
       "id": "105701-105701211",
+      "skillIconId": 20046,
+      "skillIcon": "/assets/skills/20046.png",
+      "previousSkillIconId": 20042,
+      "previousSkillIcon": "/assets/skills/20042.png",
       "gameSkillId": 105701211,
       "evolutionReleaseDate": null,
       "character": "Mr. C.B.",
@@ -1345,41 +1702,53 @@
       "characterCardId": 105701,
       "name": "Spring from the Earth",
       "previousSkill": "Encroaching Shadow",
-      "previousDescription": "Chaser・During any Last Spurt straight, your acceleration will increase",
+      "previousDescription": "Increase acceleration on a straight in the last spurt. (End Closer)",
       "previousEffects": {
-        "description": "Chaser・During any Last Spurt straight, your acceleration will increase",
+        "description": "Increase acceleration on a straight in the last spurt. (End Closer)",
         "baseDuration": [
           0.9
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Chaser・During a Last Spurt straight, your acceleration and FoV will increase",
+        "description": "Increase acceleration and slightly widen field of view on a straight during the last spurt. (End Closer)",
         "baseDuration": [
           0.9
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Field of vision",
-            "value": 5
+            "value": 5,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/105701.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/105701-mr-cb",
-      "releaseDate": "2023-02-24",
-      "source": "https://gametora.com/umamusume/characters/105701-mr-cb",
-      "skillIconId": 20046,
-      "skillIcon": "/assets/skills/20046.png",
       "previousTechnicalConditions": [
         {
           "condition": "running_style==4&is_lastspurt==1&corner==0",
@@ -1392,11 +1761,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20042,
-      "previousSkillIcon": "/assets/skills/20042.png"
+      "portrait": "/assets/characters/105701.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/105701-mr-cb",
+      "releaseDate": "2023-02-24",
+      "source": "https://gametora.com/umamusume/characters/105701-mr-cb"
     },
     {
       "id": "110501-110501111",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 110501111,
       "evolutionReleaseDate": null,
       "character": "Neo Universe",
@@ -1404,40 +1779,46 @@
       "characterCardId": 110501,
       "name": "Beyond the Stars with You",
       "previousSkill": "Come What May",
-      "previousDescription": "Medium・If you're in a good position on the Final Straight during the Final Leg, your speed will increase",
+      "previousDescription": "Increase velocity when well-positioned on a straight in the last spurt. (Medium)",
       "previousEffects": {
-        "description": "Medium・If you're in a good position on the Final Straight during the Final Leg, your speed will increase",
+        "description": "Increase velocity when well-positioned on a straight in the last spurt. (Medium)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Medium・If you are in a good position on the Final Straight during the Final Leg, your speed will greatly increase",
+        "description": "Greatly increase velocity when well-positioned on a straight in the last spurt. (Medium)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.45
+            "value": 0.45,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/110501.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/110501-neo-universe",
-      "releaseDate": "2023-04-19",
-      "source": "https://gametora.com/umamusume/characters/110501-neo-universe",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
-          "condition": "distance_type==3&is_last_straight==1&order_rate>=20&order_rate<=60&phase>=2",
+          "condition": "distance_type==3&is_lastspurt==1&corner==0&order_rate>=20&order_rate<=60",
           "precondition": null
         }
       ],
@@ -1447,11 +1828,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/110501.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/110501-neo-universe",
+      "releaseDate": "2023-04-19",
+      "source": "https://gametora.com/umamusume/characters/110501-neo-universe"
     },
     {
       "id": "110501-110501211",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 110501211,
       "evolutionReleaseDate": null,
       "character": "Neo Universe",
@@ -1459,37 +1846,43 @@
       "characterCardId": 110501,
       "name": "Cross the Sea of Stars",
       "previousSkill": "Luminescence",
-      "previousDescription": "Medium・After activating 13 other skills, you will get a speed boost",
+      "previousDescription": "Surge ahead upon activating 13 skills this race. (Medium)",
       "previousEffects": {
-        "description": "Medium・After activating 13 other skills, you will get a speed boost",
+        "description": "Surge ahead upon activating 13 skills this race. (Medium)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Current speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Medium・After activating 13 other skills, your speed will increase",
+        "description": "Surge ahead for a medium duration upon activating 13 skills this race. (Medium)",
         "baseDuration": [
           4
         ],
         "effects": [
           {
             "name": "Current speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/110501.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/110501-neo-universe",
-      "releaseDate": "2023-04-19",
-      "source": "https://gametora.com/umamusume/characters/110501-neo-universe",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "distance_type==3&activate_count_all>=13",
@@ -1502,11 +1895,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/110501.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/110501-neo-universe",
+      "releaseDate": "2023-04-19",
+      "source": "https://gametora.com/umamusume/characters/110501-neo-universe"
     },
     {
       "id": "105102-105102111",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 105102111,
       "evolutionReleaseDate": null,
       "character": "Nishino Flower",
@@ -1514,41 +1913,53 @@
       "characterCardId": 105102,
       "name": "Flower Girl's Blessing",
       "previousSkill": "Crescent Gust",
-      "previousDescription": "Mile・At a random point on a random corner, your speed will increase",
+      "previousDescription": "Increase velocity on a corner. (Mile)",
       "previousEffects": {
-        "description": "Mile・At a random point on a random corner, your speed will increase",
+        "description": "Increase velocity on a corner. (Mile)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Mile・At a random point on a random corner, your speed will increase, and you will slightly increase speed of all your teammates",
+        "description": "Greatly increase own velocity and slightly increase velocity of other team members on a corner. (Mile)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.15
+            "value": 0.15,
+            "target": 11,
+            "targetDetails": 0,
+            "targetLabel": "Other team members",
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Target speed",
-            "value": 0.3
+            "value": 0.3,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/105102.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/105102-nishino-flower",
-      "releaseDate": "2023-05-29",
-      "source": "https://gametora.com/umamusume/characters/105102-nishino-flower",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "distance_type==2&all_corner_random==1",
@@ -1561,11 +1972,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/105102.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/105102-nishino-flower",
+      "releaseDate": "2023-05-29",
+      "source": "https://gametora.com/umamusume/characters/105102-nishino-flower"
     },
     {
       "id": "105102-105102211",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 105102211,
       "evolutionReleaseDate": null,
       "character": "Nishino Flower",
@@ -1573,41 +1990,53 @@
       "characterCardId": 105102,
       "name": "Veil in the Spring Breeze",
       "previousSkill": "Master of Declines",
-      "previousDescription": "At a random point on a random downhill, your speed will increase",
+      "previousDescription": "Increase velocity on a downhill.",
       "previousEffects": {
-        "description": "At a random point on a random downhill, your speed will increase",
+        "description": "Increase velocity on a downhill.",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Short/Mile・At a random point on a random downhill, your speed and acceleration will increase",
+        "description": "Increase velocity and slightly increase acceleration on a downhill. (Sprint/Mile)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Acceleration",
-            "value": 0.2
+            "value": 0.2,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/105102.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/105102-nishino-flower",
-      "releaseDate": "2023-05-29",
-      "source": "https://gametora.com/umamusume/characters/105102-nishino-flower",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "down_slope_random==1",
@@ -1620,11 +2049,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/105102.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/105102-nishino-flower",
+      "releaseDate": "2023-05-29",
+      "source": "https://gametora.com/umamusume/characters/105102-nishino-flower"
     },
     {
       "id": "104102-104102211",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 104102211,
       "evolutionReleaseDate": null,
       "character": "Sakura Bakushin O",
@@ -1632,37 +2067,43 @@
       "characterCardId": 104102,
       "name": "Baku-speed! BakuSHIIIIN!",
       "previousSkill": "Shocking Flash",
-      "previousDescription": "Short・At a random point on a random straight, your speed will increase",
+      "previousDescription": "Increase velocity on a straight. (Sprint)",
       "previousEffects": {
-        "description": "Short・At a random point on a random straight, your speed will increase",
+        "description": "Increase velocity on a straight. (Sprint)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Short・Increases speed on straights",
+        "description": "Surge ahead for a medium duration on a straight. (Sprint)",
         "baseDuration": [
           4
         ],
         "effects": [
           {
             "name": "Current speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/104102.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/104102-sakura-bakushin-o",
-      "releaseDate": "2023-04-28",
-      "source": "https://gametora.com/umamusume/characters/104102-sakura-bakushin-o",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "distance_type==1&straight_random==1",
@@ -1675,11 +2116,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/104102.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/104102-sakura-bakushin-o",
+      "releaseDate": "2023-04-28",
+      "source": "https://gametora.com/umamusume/characters/104102-sakura-bakushin-o"
     },
     {
       "id": "104102-104102111",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 104102111,
       "evolutionReleaseDate": null,
       "character": "Sakura Bakushin O",
@@ -1687,37 +2134,43 @@
       "characterCardId": 104102,
       "name": "Full Charge! BAKUSHIIIN!",
       "previousSkill": "In High Spirits",
-      "previousDescription": "Short・If you're in the first half of the pack during the second half of the Middle Leg, your speed will increase",
+      "previousDescription": "Increase velocity when positioned toward the front upon approaching late-race. (Sprint)",
       "previousEffects": {
-        "description": "Short・If you're in the first half of the pack during the second half of the Middle Leg, your speed will increase",
+        "description": "Increase velocity when positioned toward the front upon approaching late-race. (Sprint)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Short・If you're in the first half of the pack during the second half of the Middle Leg, your speed will greatly increase",
+        "description": "Greatly increase velocity when positioned toward the front upon approaching late-race. (Sprint)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.45
+            "value": 0.45,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/104102.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/104102-sakura-bakushin-o",
-      "releaseDate": "2023-04-28",
-      "source": "https://gametora.com/umamusume/characters/104102-sakura-bakushin-o",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "distance_type==1&phase_laterhalf_random==1&order_rate<=50",
@@ -1730,11 +2183,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/104102.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/104102-sakura-bakushin-o",
+      "releaseDate": "2023-04-28",
+      "source": "https://gametora.com/umamusume/characters/104102-sakura-bakushin-o"
     },
     {
       "id": "106902-106902111",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 106902111,
       "evolutionReleaseDate": null,
       "character": "Sakura Chiyono O",
@@ -1742,37 +2201,43 @@
       "characterCardId": 106902,
       "name": "Bloom Down the Branch",
       "previousSkill": "Beeline Burst",
-      "previousDescription": "At a random point on a random straight, your speed will increase",
+      "previousDescription": "Increase velocity on a straight.",
       "previousEffects": {
-        "description": "At a random point on a random straight, your speed will increase",
+        "description": "Increase velocity on a straight.",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "At a random point on a random straight, your speed will greatly increase",
+        "description": "Greatly increase velocity on a straight.",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.45
+            "value": 0.45,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/106902.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/106902-sakura-chiyono-o",
-      "releaseDate": "2023-03-29",
-      "source": "https://gametora.com/umamusume/characters/106902-sakura-chiyono-o",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "straight_random==1",
@@ -1785,11 +2250,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/106902.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/106902-sakura-chiyono-o",
+      "releaseDate": "2023-03-29",
+      "source": "https://gametora.com/umamusume/characters/106902-sakura-chiyono-o"
     },
     {
       "id": "106902-106902211",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 106902211,
       "evolutionReleaseDate": null,
       "character": "Sakura Chiyono O",
@@ -1797,45 +2268,63 @@
       "characterCardId": 106902,
       "name": "I Don't Wanna Lose!",
       "previousSkill": "Burning Soul",
-      "previousDescription": "Medium・If you're in the middle of the pack during the Middle Leg and someone is blocking you from the side, your speed will increase and your stamina will slightly recover",
+      "previousDescription": "Moderately recover endurance and increase velocity when engaging in a challenge midpack mid-race. (Medium)",
       "previousEffects": {
-        "description": "Medium・If you're in the middle of the pack during the Middle Leg and someone is blocking you from the side, your speed will increase and your stamina will slightly recover",
+        "description": "Moderately recover endurance and increase velocity when engaging in a challenge midpack mid-race. (Medium)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Stamina recovery",
-            "value": 0.035
+            "value": 0.035,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Medium・If you're in the middle of the pack during the Middle Leg and someone is blocking you from the side, your speed will increase and your stamina will recover",
+        "description": "Recover endurance and increase velocity when engaging in a challenge midpack mid-race. (Medium)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Stamina recovery",
-            "value": 0.055
+            "value": 0.055,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/106902.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/106902-sakura-chiyono-o",
-      "releaseDate": "2023-03-29",
-      "source": "https://gametora.com/umamusume/characters/106902-sakura-chiyono-o",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "distance_type==3&phase==1&order_rate<=80&order_rate>=30&blocked_side_continuetime>=2",
@@ -1848,11 +2337,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/106902.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/106902-sakura-chiyono-o",
+      "releaseDate": "2023-03-29",
+      "source": "https://gametora.com/umamusume/characters/106902-sakura-chiyono-o"
     },
     {
       "id": "107601-107601211",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 107601211,
       "evolutionReleaseDate": null,
       "character": "Sakura Laurel",
@@ -1860,37 +2355,43 @@
       "characterCardId": 107601,
       "name": "Blossom for Us!",
       "previousSkill": "In One Fell Swoop",
-      "previousDescription": "Betweener・Long・If you have surplus strength during the first half of the Final Leg, your speed will increase",
+      "previousDescription": "If still going strong, surge ahead in the early part of late-race. (Late, Long)",
       "previousEffects": {
-        "description": "Betweener・Long・If you have surplus strength during the first half of the Final Leg, your speed will increase",
+        "description": "If still going strong, surge ahead in the early part of late-race. (Late, Long)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Current speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Betweener・Long・If you have surplus strength during the first half of the Final Leg, your speed will greatly increase",
+        "description": "Greatly surge ahead if still going strong in the early part of late-race. (Late, Long)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Current speed",
-            "value": 0.45
+            "value": 0.45,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/107601.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/107601-sakura-laurel",
-      "releaseDate": "2023-04-10",
-      "source": "https://gametora.com/umamusume/characters/107601-sakura-laurel",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "distance_type==4&running_style==3&phase_firsthalf_random==2&lastspurt==2",
@@ -1903,11 +2404,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/107601.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/107601-sakura-laurel",
+      "releaseDate": "2023-04-10",
+      "source": "https://gametora.com/umamusume/characters/107601-sakura-laurel"
     },
     {
       "id": "107601-107601111",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 107601111,
       "evolutionReleaseDate": null,
       "character": "Sakura Laurel",
@@ -1915,41 +2422,53 @@
       "characterCardId": 107601,
       "name": "Open All the Buds",
       "previousSkill": "Keep Going!",
-      "previousDescription": "Betweener・At a random point during the Middle Leg, use a little extra stamina to increase your speed greatly",
+      "previousDescription": "Moderately expend endurance to greatly increase velocity mid-race. (Late Surger)",
       "previousEffects": {
-        "description": "Betweener・At a random point during the Middle Leg, use a little extra stamina to increase your speed greatly",
+        "description": "Moderately expend endurance to greatly increase velocity mid-race. (Late Surger)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.45
+            "value": 0.45,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Stamina recovery",
-            "value": -0.02
+            "value": -0.02,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Betweener・Greatly increase speed during the Middle Leg",
+        "description": "Greatly increase velocity mid-race. (Late Surger)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.45
+            "value": 0.45,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/107601.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/107601-sakura-laurel",
-      "releaseDate": "2023-04-10",
-      "source": "https://gametora.com/umamusume/characters/107601-sakura-laurel",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "running_style==3&phase_random==1",
@@ -1962,11 +2481,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/107601.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/107601-sakura-laurel",
+      "releaseDate": "2023-04-10",
+      "source": "https://gametora.com/umamusume/characters/107601-sakura-laurel"
     },
     {
       "id": "100202-100202211",
+      "skillIconId": 20046,
+      "skillIcon": "/assets/skills/20046.png",
+      "previousSkillIconId": 20042,
+      "previousSkillIcon": "/assets/skills/20042.png",
       "gameSkillId": 100202211,
       "evolutionReleaseDate": null,
       "character": "Silence Suzuka",
@@ -1974,37 +2499,43 @@
       "characterCardId": 100202,
       "name": "Ráfaga Azul",
       "previousSkill": "Before Anyone!",
-      "previousDescription": "Medium・At the start of the race, your acceleration will increase",
+      "previousDescription": "Increase acceleration in the start dash. (Medium)",
       "previousEffects": {
-        "description": "Medium・At the start of the race, your acceleration will increase",
+        "description": "Increase acceleration in the start dash. (Medium)",
         "baseDuration": [
           1.5
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Medium・At the start of the race, your acceleration will greatly increase",
+        "description": "Greatly increase acceleration at the start of the race. (Medium)",
         "baseDuration": [
           1.5
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.5
+            "value": 0.5,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/100202.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/100202-silence-suzuka",
-      "releaseDate": "2023-07-31",
-      "source": "https://gametora.com/umamusume/characters/100202-silence-suzuka",
-      "skillIconId": 20046,
-      "skillIcon": "/assets/skills/20046.png",
       "previousTechnicalConditions": [
         {
           "condition": "distance_type==3&always==1",
@@ -2017,11 +2548,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20042,
-      "previousSkillIcon": "/assets/skills/20042.png"
+      "portrait": "/assets/characters/100202.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/100202-silence-suzuka",
+      "releaseDate": "2023-07-31",
+      "source": "https://gametora.com/umamusume/characters/100202-silence-suzuka"
     },
     {
       "id": "100202-100202111",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 100202111,
       "evolutionReleaseDate": null,
       "character": "Silence Suzuka",
@@ -2029,37 +2566,43 @@
       "characterCardId": 100202,
       "name": "Ultramarine Getaway",
       "previousSkill": "Escape Artist",
-      "previousDescription": "Runner・If you're in the first half of the pack at a random point during the Middle Leg, your speed will increase",
+      "previousDescription": "Increase ability to go to the front mid-race. (Front Runner)",
       "previousEffects": {
-        "description": "Runner・If you're in the first half of the pack at a random point during the Middle Leg, your speed will increase",
+        "description": "Increase ability to go to the front mid-race. (Front Runner)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Runner・If you're in the first half of the pack at a random point during the Middle Leg, your speed will greatly increase",
+        "description": "Greatly increase velocity when positioned toward the front mid-race. (Front Runner)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.45
+            "value": 0.45,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/100202.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/100202-silence-suzuka",
-      "releaseDate": "2023-07-31",
-      "source": "https://gametora.com/umamusume/characters/100202-silence-suzuka",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "running_style==1&phase_random==1&order_rate<=50",
@@ -2072,11 +2615,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/100202.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/100202-silence-suzuka",
+      "releaseDate": "2023-07-31",
+      "source": "https://gametora.com/umamusume/characters/100202-silence-suzuka"
     },
     {
       "id": "107001-107001211",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 107001211,
       "evolutionReleaseDate": null,
       "character": "Sirius Symboli",
@@ -2084,37 +2633,43 @@
       "characterCardId": 107001,
       "name": "Arabesque of the Brightest Star",
       "previousSkill": "Killer Tunes",
-      "previousDescription": "Medium・If you're in the first half of the pack at a random point during the Middle Leg, your speed will increase",
+      "previousDescription": "Increase positioning ability when positioned toward the front mid-race. (Medium)",
       "previousEffects": {
-        "description": "Medium・If you're in the first half of the pack at a random point during the Middle Leg, your speed will increase",
+        "description": "Increase positioning ability when positioned toward the front mid-race. (Medium)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Medium・If you're in the first half of the pack at a random point during the Middle Leg, your speed will greatly increase",
+        "description": "Greatly increase velocity when positioned toward the front mid-race. (Medium)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.45
+            "value": 0.45,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/107001.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/107001-sirius-symboli",
-      "releaseDate": "2023-07-21",
-      "source": "https://gametora.com/umamusume/characters/107001-sirius-symboli",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "distance_type==3&phase_random==1&order_rate<=50",
@@ -2127,11 +2682,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/107001.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/107001-sirius-symboli",
+      "releaseDate": "2023-07-21",
+      "source": "https://gametora.com/umamusume/characters/107001-sirius-symboli"
     },
     {
       "id": "107001-107001111",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 107001111,
       "evolutionReleaseDate": null,
       "character": "Sirius Symboli",
@@ -2139,40 +2700,46 @@
       "characterCardId": 107001,
       "name": "Unyielding Aster",
       "previousSkill": "Come What May",
-      "previousDescription": "Medium・If you're in a good position on the Final Straight during the Final Leg, your speed will increase",
+      "previousDescription": "Increase velocity when well-positioned on a straight in the last spurt. (Medium)",
       "previousEffects": {
-        "description": "Medium・If you're in a good position on the Final Straight during the Final Leg, your speed will increase",
+        "description": "Increase velocity when well-positioned on a straight in the last spurt. (Medium)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Medium・If you are in a good position on the Final Straight during the Final Leg, your speed will greatly increase",
+        "description": "Greatly increase velocity when well-positioned on a straight in the last spurt. (Medium)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.45
+            "value": 0.45,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/107001.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/107001-sirius-symboli",
-      "releaseDate": "2023-07-21",
-      "source": "https://gametora.com/umamusume/characters/107001-sirius-symboli",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
-          "condition": "distance_type==3&is_last_straight==1&order_rate>=20&order_rate<=60&phase>=2",
+          "condition": "distance_type==3&is_lastspurt==1&corner==0&order_rate>=20&order_rate<=60",
           "precondition": null
         }
       ],
@@ -2182,11 +2749,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/107001.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/107001-sirius-symboli",
+      "releaseDate": "2023-07-21",
+      "source": "https://gametora.com/umamusume/characters/107001-sirius-symboli"
     },
     {
       "id": "108301-108301211",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 108301211,
       "evolutionReleaseDate": null,
       "character": "Symboli Kris S",
@@ -2194,41 +2767,53 @@
       "characterCardId": 108301,
       "name": "Imposing Innovation",
       "previousSkill": "Sure Shot",
-      "previousDescription": "Long・If you're not in the front during the second half of the Middle Leg, your speed will increase",
+      "previousDescription": "Increase velocity when positioned toward the back upon approaching late-race. (Long)",
       "previousEffects": {
-        "description": "Long・If you're not in the front during the second half of the Middle Leg, your speed will increase",
+        "description": "Increase velocity when positioned toward the back upon approaching late-race. (Long)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Medium/Long・If you're not in the front during the second half of the Middle Leg, your speed will increase and your stamina will slightly recover",
+        "description": "Increase velocity and slightly recover endurance when positioned toward the back upon approaching late-race. (Medium/Long)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Stamina recovery",
-            "value": 0.015
+            "value": 0.015,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/108301.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/108301-symboli-kris-s",
-      "releaseDate": "2023-03-20",
-      "source": "https://gametora.com/umamusume/characters/108301-symboli-kris-s",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "distance_type==4&phase_laterhalf_random==1&order_rate>=40",
@@ -2241,11 +2826,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/108301.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/108301-symboli-kris-s",
+      "releaseDate": "2023-03-20",
+      "source": "https://gametora.com/umamusume/characters/108301-symboli-kris-s"
     },
     {
       "id": "108301-108301111",
+      "skillIconId": 20046,
+      "skillIcon": "/assets/skills/20046.png",
+      "previousSkillIconId": 20042,
+      "previousSkillIcon": "/assets/skills/20042.png",
       "gameSkillId": 108301111,
       "evolutionReleaseDate": null,
       "character": "Symboli Kris S",
@@ -2253,49 +2844,83 @@
       "characterCardId": 108301,
       "name": "Simple and Sturdy",
       "previousSkill": "Claw Forward",
-      "previousDescription": "Betweener・Long・During the Last Spurt, if you're not in the front, use some stamina to increase your acceleration",
+      "previousDescription": "Moderately expend endurance to increase acceleration when positioned midpack or further back in the last spurt. (Late, Long)",
       "previousEffects": {
-        "description": "Betweener・Long・During the Last Spurt, if you're not in the front, use some stamina to increase your acceleration",
+        "description": "Moderately expend endurance to increase acceleration when positioned midpack or further back in the last spurt. (Late, Long)",
         "baseDuration": [
           1.5
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Stamina recovery",
-            "value": -0.02
+            "value": -0.02,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Betweener・Long・Increase your acceleration by slightly using stamina during the second half of the Last Spurt, or recover instead of using stamina on the Nakayama Racetrack",
+        "description": "Moderately expend endurance to increase acceleration when in midpack or further back in the last spurt. If at Nakayama Racecourse, slightly recover endurance instead of expending it. (Late, Long)",
         "baseDuration": [
           1.5
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
           },
           {
             "name": "Stamina recovery",
-            "value": 0.015
+            "value": 0.015,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 2
+          },
+          {
+            "name": "Acceleration",
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 2,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
           },
           {
             "name": "Stamina recovery",
-            "value": -0.02
+            "value": -0.02,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 2,
+            "conditionEffectIndex": 2,
+            "conditionCount": 2
           }
         ]
       },
-      "portrait": "/assets/characters/108301.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/108301-symboli-kris-s",
-      "releaseDate": "2023-03-20",
-      "source": "https://gametora.com/umamusume/characters/108301-symboli-kris-s",
-      "skillIconId": 20046,
-      "skillIcon": "/assets/skills/20046.png",
       "previousTechnicalConditions": [
         {
           "condition": "distance_type==4&running_style==3&is_lastspurt==1&order_rate>=40",
@@ -2312,11 +2937,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20042,
-      "previousSkillIcon": "/assets/skills/20042.png"
+      "portrait": "/assets/characters/108301.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/108301-symboli-kris-s",
+      "releaseDate": "2023-03-20",
+      "source": "https://gametora.com/umamusume/characters/108301-symboli-kris-s"
     },
     {
       "id": "108401-108401211",
+      "skillIconId": 10016,
+      "skillIcon": "/assets/skills/10016.png",
+      "previousSkillIconId": 10012,
+      "previousSkillIcon": "/assets/skills/10012.png",
       "gameSkillId": 108401211,
       "evolutionReleaseDate": null,
       "character": "Tanino Gimlet",
@@ -2324,41 +2955,59 @@
       "characterCardId": 108401,
       "name": "Intoxicate the World",
       "previousSkill": "Part the Clouds",
-      "previousDescription": "Mile/Medium・If your base Speed and Power are both at least 1000, they will increase by additional 60 points",
+      "previousDescription": "Increase Speed and Power when both attributes exceed a certain amount. (Mile/Medium)",
       "previousEffects": {
-        "description": "Mile/Medium・If your base Speed and Power are both at least 1000, they will increase by additional 60 points",
+        "description": "Increase Speed and Power when both attributes exceed a certain amount. (Mile/Medium)",
         "baseDuration": [],
         "effects": [
           {
             "name": "Speed stat",
-            "value": 60
+            "value": 60,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Power stat",
-            "value": 60
+            "value": 60,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Mile/Medium・If your base Speed and Power are both at least 1000, they will increase by additional 80 points",
+        "description": "Greatly increase Speed and Power when both attributes exceed a certain amount. (Mile/Medium)",
         "baseDuration": [],
         "effects": [
           {
             "name": "Speed stat",
-            "value": 80
+            "value": 80,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Power stat",
-            "value": 80
+            "value": 80,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/108401.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/108401-tanino-gimlet",
-      "releaseDate": "2023-05-19",
-      "source": "https://gametora.com/umamusume/characters/108401-tanino-gimlet",
-      "skillIconId": 10016,
-      "skillIcon": "/assets/skills/10016.png",
       "previousTechnicalConditions": [
         {
           "condition": "base_speed>=1000&base_power>=1000&distance_type==2@base_speed>=1000&base_power>=1000&distance_type==3",
@@ -2371,11 +3020,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 10012,
-      "previousSkillIcon": "/assets/skills/10012.png"
+      "portrait": "/assets/characters/108401.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/108401-tanino-gimlet",
+      "releaseDate": "2023-05-19",
+      "source": "https://gametora.com/umamusume/characters/108401-tanino-gimlet"
     },
     {
       "id": "108401-108401111",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 108401111,
       "evolutionReleaseDate": null,
       "character": "Tanino Gimlet",
@@ -2383,37 +3038,43 @@
       "characterCardId": 108401,
       "name": "The Stormcaller of Destruction",
       "previousSkill": "Sturm und Drang",
-      "previousDescription": "Chaser・If you were in the second half of the pack in the Final Leg, then during the first half of the Last Spurt, your speed will increase",
+      "previousDescription": "Increase velocity during the last spurt when positioned toward the back late-race. (End Closer)",
       "previousEffects": {
-        "description": "Chaser・If you were in the second half of the pack in the Final Leg, then during the first half of the Last Spurt, your speed will increase",
+        "description": "Increase velocity during the last spurt when positioned toward the back late-race. (End Closer)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Chaser・If you were in the second half of the pack in the Final Leg, then during the first half of the Last Spurt, your speed will greatly increase",
+        "description": "Greatly increase velocity in the last spurt when positioned toward the back late-race. (End Closer)",
         "baseDuration": [
           3
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.45
+            "value": 0.45,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/108401.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/108401-tanino-gimlet",
-      "releaseDate": "2023-05-19",
-      "source": "https://gametora.com/umamusume/characters/108401-tanino-gimlet",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "running_style==4&phase_firsthalf_random==3&is_lastspurt==1",
@@ -2426,11 +3087,17 @@
           "precondition": "phase>=2&distance_diff_rate>=50"
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/108401.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/108401-tanino-gimlet",
+      "releaseDate": "2023-05-19",
+      "source": "https://gametora.com/umamusume/characters/108401-tanino-gimlet"
     },
     {
       "id": "104802-104802111",
+      "skillIconId": 20046,
+      "skillIcon": "/assets/skills/20046.png",
+      "previousSkillIconId": 20042,
+      "previousSkillIcon": "/assets/skills/20042.png",
       "gameSkillId": 104802111,
       "evolutionReleaseDate": null,
       "character": "Tosen Jordan",
@@ -2438,41 +3105,63 @@
       "characterCardId": 104802,
       "name": "I Can Totes Shake 'Em!",
       "previousSkill": "From the Brink",
-      "previousDescription": "Medium・During the first half of the Final Leg, if you're not near the front, your acceleration will increase",
+      "previousDescription": "Increase acceleration when positioned midpack or further back in the early part of late-race. (Medium)",
       "previousEffects": {
-        "description": "Medium・During the first half of the Final Leg, if you're not near the front, your acceleration will increase",
+        "description": "Increase acceleration when positioned midpack or further back in the early part of late-race. (Medium)",
         "baseDuration": [
           1.8
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Medium・At a random point during the Final Corner, if you're not in the front, your acceleration will increase; in Tokyo, your speed will also slightly increase",
+        "description": "Increase acceleration when positioned midpack or further back on the final corner. If it's at Tokyo Racecourse, also moderately increase velocity. (Medium)",
         "baseDuration": [
           1.8
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
           },
           {
             "name": "Target speed",
-            "value": 0.25
+            "value": 0.25,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 2
+          },
+          {
+            "name": "Acceleration",
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 2,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
           }
         ]
       },
-      "portrait": "/assets/characters/104802.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/104802-tosen-jordan",
-      "releaseDate": "2023-06-29",
-      "source": "https://gametora.com/umamusume/characters/104802-tosen-jordan",
-      "skillIconId": 20046,
-      "skillIcon": "/assets/skills/20046.png",
       "previousTechnicalConditions": [
         {
           "condition": "distance_type==3&phase_firsthalf_random==2&order_rate>=40",
@@ -2489,11 +3178,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20042,
-      "previousSkillIcon": "/assets/skills/20042.png"
+      "portrait": "/assets/characters/104802.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/104802-tosen-jordan",
+      "releaseDate": "2023-06-29",
+      "source": "https://gametora.com/umamusume/characters/104802-tosen-jordan"
     },
     {
       "id": "104802-104802211",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 104802211,
       "evolutionReleaseDate": null,
       "character": "Tosen Jordan",
@@ -2501,45 +3196,73 @@
       "characterCardId": 104802,
       "name": "I'm Literally the Best!",
       "previousSkill": "Dauntless",
-      "previousDescription": "Betweener・If you're in the middle of the pack at a random point during the second half of the race, your speed and acceleration will increase",
+      "previousDescription": "When positioned in the midpack during the second half of the race, increase velocity and very slightly increase acceleration. (Late Surger)",
       "previousEffects": {
-        "description": "Betweener・If you're in the middle of the pack at a random point during the second half of the race, your speed and acceleration will increase",
+        "description": "When positioned in the midpack during the second half of the race, increase velocity and very slightly increase acceleration. (Late Surger)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Acceleration",
-            "value": 0.1
+            "value": 0.1,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Betweener・At a random point during the Final Corner, if you're in the middle of the pack, your speed will increase; in Medium races in Tokyo, your acceleration will also slightly increase",
+        "description": "Increase velocity when positioned midpack on the final corner. If it's a medium-distance race at Tokyo Racecourse, also slightly increase acceleration. (Late Surger)",
         "baseDuration": [
           2.4
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.35
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
           },
           {
             "name": "Acceleration",
-            "value": 0.2
+            "value": 0.2,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 2
+          },
+          {
+            "name": "Target speed",
+            "value": 0.35,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 2,
+            "conditionEffectIndex": 1,
+            "conditionCount": 2
           }
         ]
       },
-      "portrait": "/assets/characters/104802.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/104802-tosen-jordan",
-      "releaseDate": "2023-06-29",
-      "source": "https://gametora.com/umamusume/characters/104802-tosen-jordan",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "running_style==3&distance_rate_after_random==50&order_rate>=30&order_rate<=80",
@@ -2556,57 +3279,81 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/104802.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/104802-tosen-jordan",
+      "releaseDate": "2023-06-29",
+      "source": "https://gametora.com/umamusume/characters/104802-tosen-jordan"
     },
     {
       "id": "106601-106601111",
+      "skillIconId": 20016,
+      "skillIcon": "/assets/skills/20016.png",
+      "previousSkillIconId": 20012,
+      "previousSkillIcon": "/assets/skills/20012.png",
       "gameSkillId": 106601111,
       "evolutionReleaseDate": null,
       "character": "Twin Turbo",
       "outfit": "[Turbo Engine! Full Throttle!]",
       "characterCardId": 106601,
-      "name": "1000% Output!",
+      "name": "10000000% OUTPUT!",
       "previousSkill": "Givin' It 1000%",
-      "previousDescription": "Runner・At a random point during the first half of the Middle Leg, use some extra stamina to greatly increase your speed",
+      "previousDescription": "Greatly expend endurance and greatly increase velocity in the early part of mid-race. (Front Runner)",
       "previousEffects": {
-        "description": "Runner・At a random point during the first half of the Middle Leg, use some extra stamina to greatly increase your speed",
+        "description": "Greatly expend endurance and greatly increase velocity in the early part of mid-race. (Front Runner)",
         "baseDuration": [
           2.7
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.45
+            "value": 0.45,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Stamina recovery",
-            "value": -0.04
+            "value": -0.04,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Runner・During the first half of the Middle Leg, you will use extra stamina to increase speed tremendously",
+        "description": "Greatly expend endurance to massively increase velocity in the early part of mid-race. (Front Runner)",
         "baseDuration": [
           2.7
         ],
         "effects": [
           {
             "name": "Target speed",
-            "value": 0.55
+            "value": 0.55,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           },
           {
             "name": "Stamina recovery",
-            "value": -0.04
+            "value": -0.04,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 2,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/106601.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/106601-twin-turbo",
-      "releaseDate": "2023-02-24",
-      "source": "https://gametora.com/umamusume/characters/106601-twin-turbo",
-      "skillIconId": 20016,
-      "skillIcon": "/assets/skills/20016.png",
       "previousTechnicalConditions": [
         {
           "condition": "phase_firsthalf_random==1&running_style==1",
@@ -2619,11 +3366,17 @@
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20012,
-      "previousSkillIcon": "/assets/skills/20012.png"
+      "portrait": "/assets/characters/106601.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/106601-twin-turbo",
+      "releaseDate": "2023-02-24",
+      "source": "https://gametora.com/umamusume/characters/106601-twin-turbo"
     },
     {
       "id": "106601-106601211",
+      "skillIconId": 20046,
+      "skillIcon": "/assets/skills/20046.png",
+      "previousSkillIconId": 20042,
+      "previousSkillIcon": "/assets/skills/20042.png",
       "gameSkillId": 106601211,
       "evolutionReleaseDate": null,
       "character": "Twin Turbo",
@@ -2631,51 +3384,59 @@
       "characterCardId": 106601,
       "name": "Turbo's Leadin' the Charge!",
       "previousSkill": "Taking the Lead",
-      "previousDescription": "Runner・At the start of the race, your acceleration will increase",
+      "previousDescription": "Increase ability to go to the front early-race. (Front Runner)",
       "previousEffects": {
-        "description": "Runner・At the start of the race, your acceleration will increase",
+        "description": "Increase ability to go to the front early-race. (Front Runner)",
         "baseDuration": [
           1.2
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.4
+            "value": 0.4,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
       "evolutionEffects": {
-        "description": "Runner・At the start of the race, your acceleration will greatly increase",
+        "description": "Greatly increase acceleration in the start dash. (Front Runner)",
         "baseDuration": [
           1.2
         ],
         "effects": [
           {
             "name": "Acceleration",
-            "value": 0.5
+            "value": 0.5,
+            "target": null,
+            "targetDetails": null,
+            "targetLabel": null,
+            "conditionIndex": 1,
+            "conditionEffectIndex": 1,
+            "conditionCount": 1
           }
         ]
       },
-      "portrait": "/assets/characters/106601.png",
-      "profileUrl": "https://gametora.com/umamusume/characters/106601-twin-turbo",
-      "releaseDate": "2023-02-24",
-      "source": "https://gametora.com/umamusume/characters/106601-twin-turbo",
-      "skillIconId": 20046,
-      "skillIcon": "/assets/skills/20046.png",
       "previousTechnicalConditions": [
         {
-          "condition": "running_style==1&always==1",
+          "condition": "running_style==1&phase==0",
           "precondition": null
         }
       ],
       "evolutionTechnicalConditions": [
         {
-          "condition": "running_style==1&always==1",
+          "condition": "running_style==1&phase==0",
           "precondition": null
         }
       ],
-      "previousSkillIconId": 20042,
-      "previousSkillIcon": "/assets/skills/20042.png"
+      "portrait": "/assets/characters/106601.png",
+      "profileUrl": "https://gametora.com/umamusume/characters/106601-twin-turbo",
+      "releaseDate": "2023-02-24",
+      "source": "https://gametora.com/umamusume/characters/106601-twin-turbo"
     }
   ]
 }
